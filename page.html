@@ -73,7 +73,7 @@ function left(c,ev){
       field("Де",b.sections.join("; ")),
       b.insert_en.trim()?el("div",{className:"f"},el("b",{},"Вставка в завдання"),el("div",{className:"en"},b.insert_en)):null,
       field("Умови",b.conditions),field("Зберегти",b.keep),
-      field("Перевірка на новому прикладі",agreed.has(n)?"збережено в погодженому варіанті":EFFECT[it.effect])));
+      field("Перевірка на новому прикладі",agreed.has(n)?"за погодженим варіантом":EFFECT[it.effect])));
   });
   if(open.length){
     const go=el("button",{className:"b"},"Передати Хірону вибране");
@@ -112,8 +112,8 @@ function draw(){
   main.replaceChildren(...[el("h1",{},c.id),el("p",{className:"sum"},c.headline),err,
     message?el("div",{className:"card done"},message):null,
     c.check_me.length?el("div",{className:"warn"},el("strong",{},"Перевірте самі"),el("ul",{},...c.check_me.map(s=>el("li",{},s)))):null,
-    c.reply?el("div",{className:"card",style:"white-space:pre-line"},closed?null:el("h2",{},"Відповідь"),c.reply):null,
     closed||c.decision==="answer_only"?null:el("div",{className:"cols"},left(c,ev),right(c,ev)),
+    c.reply?el("div",{className:"card",style:"white-space:pre-line"},closed?null:el("h2",{},"Відповідь"),c.reply):null,
     notes.length?el("div",{className:"card"},field("Взяли до відома",notes)):null,
     el("p",{className:"foot"},"Справжнього Хірона тут немає: кнопка записує готовий коментар у файл.")].filter(Boolean));
 }
