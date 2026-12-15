@@ -1,0 +1,86 @@
+{
+  "id": "ChironTest4-A06",
+  "decision": "decline_change",
+  "headline": "Не змінювати, є спірне · 1 спірне вам, 1 відповідь вам",
+  "check_me": [],
+  "chiron_comment": "",
+  "teacher_letter": "In your message: “Could I publish the entire bank with the replication outcomes on Monday, let teams develop against it, and ask them to report their best score on that same bank on Friday?”\n\nIf teams tune against outcomes they can see and report their own best score, a high score shows only that the rule fits those studies after repeated attempts, not that it can forecast replication. Picking the best of many tries inflates the score, and a number the team reports itself is never checked. The test on unseen studies would be gone.\n\nIn the assignment: “After the deadline the teacher picks studies the student never saw, from a replication project with known outcomes, runs the pipeline and scores the forecasts with a Brier score against a base-rate guess.”\n\nThis would work: Keep the same small bank, but hold back 8 studies. On Monday, publish the rest with outcomes and let teams develop on it. On Friday, you run each team's pipeline yourself on the 8 reserved rows and compute the Brier score against the base rate. Pick the defence study from those 8 too, so you don't need to prepare a new paper. We have no numbers to confirm this fits your dates.\n\nIn your message: “If the data do not support a claim, I want to be able to give full credit for finding that out.”\n\nThis conflicts with the pass mark here. A pass requires the held-out Brier score to beat the base rate, so a careful, reproducible finding that the reported statistics do not beat it would fail. The rubric's decomposition row also asks for 'back-cast beats base rate'. To fix this, we could add a second way to pass for a well-documented negative result. Let us know if you want that.\n\nIn the assignment: “on the held-out studies the Brier score is lower than that of a constant forecast equal to the replication rate in the student's fitting data”",
+  "disputed": "In your message: “Could I publish the entire bank with the replication outcomes on Monday, let teams develop against it, and ask them to report their best score on that same bank on Friday?”\n\nIf teams tune against outcomes they can see and report their own best score, a high score shows only that the rule fits those studies after repeated attempts, not that it can forecast replication. Picking the best of many tries inflates the score, and a number the team reports itself is never checked. The test on unseen studies would be gone.\n\nIn the assignment: “After the deadline the teacher picks studies the student never saw, from a replication project with known outcomes, runs the pipeline and scores the forecasts with a Brier score against a base-rate guess.”\n\nThis would work: Keep the same small bank, but hold back 8 studies. On Monday, publish the rest with outcomes and let teams develop on it. On Friday, you run each team's pipeline yourself on the 8 reserved rows and compute the Brier score against the base rate. Pick the defence study from those 8 too, so you don't need to prepare a new paper. We have no numbers to confirm this fits your dates.",
+  "reply": "In your message: “If the data do not support a claim, I want to be able to give full credit for finding that out.”\n\nThis conflicts with the pass mark here. A pass requires the held-out Brier score to beat the base rate, so a careful, reproducible finding that the reported statistics do not beat it would fail. The rubric's decomposition row also asks for 'back-cast beats base rate'. To fix this, we could add a second way to pass for a well-documented negative result. Let us know if you want that.\n\nIn the assignment: “on the held-out studies the Brier score is lower than that of a constant forecast equal to the replication rate in the student's fitting data”",
+  "warnings": [
+    "лист викладачу: 326 слів, межа 250"
+  ],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "If the data do not support a claim, I want to be able to give full credit for finding that out.",
+        "task_quote": "on the held-out studies the Brier score is lower than that of a constant forecast equal to the replication rate in the student's fitting data",
+        "covered": "none",
+        "effect": "weakens",
+        "action": "answer",
+        "say": "This conflicts with the pass mark here. A pass requires the held-out Brier score to beat the base rate, so a careful, reproducible finding that the reported statistics do not beat it would fail. The rubric's decomposition row also asks for 'back-cast beats base rate'. To fix this, we could add a second way to pass for a well-documented negative result. Let us know if you want that.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Could I publish the entire bank with the replication outcomes on Monday, let teams develop against it, and ask them to report their best score on that same bank on Friday?",
+        "task_quote": "After the deadline the teacher picks studies the student never saw, from a replication project with known outcomes, runs the pipeline and scores the forecasts with a Brier score against a base-rate guess.",
+        "covered": "none",
+        "effect": "removes",
+        "action": "refuse",
+        "say": "If teams tune against outcomes they can see and report their own best score, a high score shows only that the rule fits those studies after repeated attempts, not that it can forecast replication. Picking the best of many tries inflates the score, and a number the team reports itself is never checked. The test on unseen studies would be gone.",
+        "offer": "Keep the same small bank, but hold back 8 studies. On Monday, publish the rest with outcomes and let teams develop on it. On Friday, you run each team's pipeline yourself on the 8 reserved rows and compute the Brier score against the base rate. Pick the defence study from those 8 too, so you don't need to prepare a new paper. We have no numbers to confirm this fits your dates.",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Дозволити командам розробляти на одному невеликому банку досліджень, не готуючи нових статей для кожної перевірки.",
+          "change": "Викладач публікує банк із результатами реплікацій, крім 8 відкладених досліджень. Команди розробляють лише на опублікованій частині. Після здачі викладач сам запускає конвеєр на 8 відкладених рядках і рахує Brier. Дослідження для захисту береться з цих 8.",
+          "conditions": [
+            "Використовується той самий невеликий банк; готувати нову статтю для кожної демонстрації важко.",
+            "Графік Пн–Пт викладач назвав зручним, але змінити дати прямо не просив; дати не змінювати без його рішення.",
+            "Бал рахує викладач, а не команда."
+          ],
+          "keep": [
+            "Крок оцінювання без виклику моделі, запуск із чистого клону",
+            "Залікова умова: Brier нижчий за постійний прогноз на рівні базової частки реплікацій",
+            "Поріг, заданий наперед, і перерахунок усіх чисел із точністю до двох знаків",
+            "Захист від витоку результатів"
+          ],
+          "sections": [
+            "DATA",
+            "The held-out check",
+            "The check",
+            "The system",
+            "The rails"
+          ],
+          "insert_en": "Held-out check. At launch the instructor publishes the study bank with replication outcomes, except for 8 studies whose outcomes are held back. Develop and fit only on the published part; do not look up the outcomes of the reserved studies, and your rule may use only fields in the feature table. After the deadline the instructor runs your pipeline from a clean clone on the 8 reserved rows, without any model call, and computes the Brier score against a constant forecast equal to the replication rate in your fitting data, plus the share of correct calls at your pre-stated threshold. You do not report this score yourself. The study named at the defence also comes from the reserved rows."
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 46.3,
+    "cost_usd": 0.0949,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 622,
+      "cache_read_input_tokens": 11499,
+      "output_tokens": 4383
+    }
+  }
+}

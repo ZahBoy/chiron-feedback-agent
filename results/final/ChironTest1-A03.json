@@ -1,0 +1,125 @@
+{
+  "id": "ChironTest1-A03",
+  "decision": "revise",
+  "headline": "Доопрацювати · 2 правки Хірону",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest1-A03. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Додати на початку речення, що купувати ЕЕГ-шолом не потрібно.\n\nЩо змінити: На початку розділу The question додати одне речення: прилад не потрібен, працюємо з готовими записами THINGS-EEG2.\n\nДе: The question.\n\nВставка англійською:\n\n> You do not need to buy or wear any EEG device: you work only with ready-made recordings from THINGS-EEG2, and for comparison you change those recordings, for example by averaging fewer trials, keeping fewer electrodes, shortening the time window or testing on a person the system never saw, with the exact conditions chosen by you in your declared grid.\n\n**Правка 2.** Викладач просить: Пояснити в тому самому реченні, що саме змінюють у готовому записі для порівняння.\n\nЩо змінити: У речення на початку The question додати перелік змін запису як приклади: менше повторів, менше електродів, коротше вікно, нова людина.\n\nДе: The question.\n\nВставка англійською:\n\n> You do not need to buy or wear any EEG device: you work only with ready-made recordings from THINGS-EEG2, and for comparison you change those recordings, for example by averaging fewer trials, keeping fewer electrodes, shortening the time window or testing on a person the system never saw, with the exact conditions chosen by you in your declared grid.\n\n**Умови:**\n\n- Рівно одне речення, спільне з пунктом про те, що змінюють у записі; не дублювати.\n- Група вже чула, що потрібен шолом; речення має прямо це спростувати.\n- Решту методики не чіпати.\n- Те саме одне речення, що й про відсутність потреби купувати прилад; не дублювати.\n- Подати як приклади: сітку умов обирає й фіксує студент.\n\n**Зберегти:**\n\n- Назва, питання, дані, held-out перевірка, pass mark, захист і рубрика без змін\n- Студент сам обирає й попередньо реєструє умови\n- Обов'язкова крос-суб'єктна умова\n- Held-out перевірка, pass mark і захист",
+  "teacher_letter": "Просимо Хірона змінити:\n\n- На самому початку завдання додамо речення про те, що прилад купувати не треба, бо студенти працюють лише з готовими записами THINGS-EEG2.\n- У те саме речення допишемо, що для порівняння в готовому записі зменшують кількість повторів, кількість електродів чи часове вікно або перевіряють на людині, якої система не бачила; які саме умови брати, вирішує студент.",
+  "disputed": "",
+  "reply": "Просимо Хірона змінити:\n\n- На самому початку завдання додамо речення про те, що прилад купувати не треба, бо студенти працюють лише з готовими записами THINGS-EEG2.\n- У те саме речення допишемо, що для порівняння в готовому записі зменшують кількість повторів, кількість електродів чи часове вікно або перевіряють на людині, якої система не бачила; які саме умови брати, вирішує студент.",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "До самої роботи з ЕЕГ дісталися хвилин через сорок: з’ясовували, що качати, що вже є у пакеті і що означає «нова людина».",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Тут я сама неправильно прочитала назву й уже встигла сказати групі, що потрібен дешевий шолом :)",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Можна додати на початку одне речення, що купувати прилад не треба",
+        "task_quote": "What could a machine infer about a person from a cheap EEG cap, and under what conditions does that inference stop working?",
+        "covered": "none",
+        "effect": "none",
+        "action": "change",
+        "say": "На самому початку завдання додамо речення про те, що прилад купувати не треба, бо студенти працюють лише з готовими записами THINGS-EEG2.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Додати на початку речення, що купувати ЕЕГ-шолом не потрібно.",
+          "change": "На початку розділу The question додати одне речення: прилад не потрібен, працюємо з готовими записами THINGS-EEG2.",
+          "conditions": [
+            "Рівно одне речення, спільне з пунктом про те, що змінюють у записі; не дублювати.",
+            "Група вже чула, що потрібен шолом; речення має прямо це спростувати.",
+            "Решту методики не чіпати."
+          ],
+          "keep": [
+            "Назва, питання, дані, held-out перевірка, pass mark, захист і рубрика без змін"
+          ],
+          "sections": [
+            "The question."
+          ],
+          "insert_en": "You do not need to buy or wear any EEG device: you work only with ready-made recordings from THINGS-EEG2, and for comparison you change those recordings, for example by averaging fewer trials, keeping fewer electrodes, shortening the time window or testing on a person the system never saw, with the exact conditions chosen by you in your declared grid."
+        }
+      },
+      {
+        "quote": "і що саме в готовому записі ми змінюємо для порівняння?",
+        "task_quote": "under which conditions they hold or fail (fewer trials, fewer electrodes, a shorter time window, a brain the system never saw)",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "У те саме речення допишемо, що для порівняння в готовому записі зменшують кількість повторів, кількість електродів чи часове вікно або перевіряють на людині, якої система не бачила; які саме умови брати, вирішує студент.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Пояснити в тому самому реченні, що саме змінюють у готовому записі для порівняння.",
+          "change": "У речення на початку The question додати перелік змін запису як приклади: менше повторів, менше електродів, коротше вікно, нова людина.",
+          "conditions": [
+            "Те саме одне речення, що й про відсутність потреби купувати прилад; не дублювати.",
+            "Подати як приклади: сітку умов обирає й фіксує студент.",
+            "Решту методики не чіпати."
+          ],
+          "keep": [
+            "Студент сам обирає й попередньо реєструє умови",
+            "Обов'язкова крос-суб'єктна умова",
+            "Held-out перевірка, pass mark і захист"
+          ],
+          "sections": [
+            "The question."
+          ],
+          "insert_en": "You do not need to buy or wear any EEG device: you work only with ready-made recordings from THINGS-EEG2, and for comparison you change those recordings, for example by averaging fewer trials, keeping fewer electrodes, shortening the time window or testing on a person the system never saw, with the exact conditions chosen by you in your declared grid."
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 36.7,
+    "cost_usd": 0.0811,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 623,
+      "cache_read_input_tokens": 12876,
+      "output_tokens": 3675
+    }
+  }
+}

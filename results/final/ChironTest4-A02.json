@@ -1,0 +1,120 @@
+{
+  "id": "ChironTest4-A02",
+  "decision": "revise",
+  "headline": "Доопрацювати · 1 правка Хірону, 2 відповіді вам",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest4-A02. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Показати студентам приклад результату «недостатня документація» на відміну від «числа не збігаються» і сказати, які докази зберегти.\n\nЩо змінити: Описати три результати для статті: відтворено, числа не збігаються, недостатня документація. Дати умовний приклад для двох останніх і перелік доказів для кожного в results folder.\n\nДе: The outcome and its test.; The system.\n\nВставка англійською:\n\n> **Three possible outcomes per paper.** (a) Reproduced: the effect size lies within 0.02 of the published value and the test statistic within rounding. (b) Numbers disagree: the input folder is complete, the headline test is run exactly as the paper describes, and the result falls outside tolerance; check 1 above describes how this is confirmed. (c) Insufficient documentation: the headline test cannot be run as described because something the paper relies on is unavailable, e.g. response categories, a coding scheme or an exclusion rule held in a supplement that cannot be downloaded. The engine stops at the gap and reports it; it never guesses the missing information. No specification curve is produced for that paper, and the output says why.\n> \n> Illustrative example of (b): the paper reports d = 0.41, t(198) = 2.90, N = 200; applying the stated exclusions to the posted file, the engine gets d = 0.29, t(198) = 2.05, N = 200.\n> Illustrative example of (c): the CSV codes item Q7 from 1 to 6; the method section says agreement was \"dichotomised as described in Supplement S2\"; the S2 link returns an error and S2 is not in the OSF project.\n> \n> **Evidence to save in the results folder.** For (b): the comparison table with both values, the R output of the headline test, the variable map and the exclusion rules used, and N after each exclusion step. For (c): what is missing and where the paper says it is described; each link or file tried, with the date and the result (error message, or not present in the project); which variables or steps cannot be built without it; and a statement that no values were invented or guessed.\n\n**Умови:**\n\n- Новий поріг не потрібен; допуск 0.02 і «within rounding» не змінювати.\n- Критерій заліку не переформульовувати. За ним «недостатня документація» не виконує check 1, а checks 2–3 для статті без кривої не визначені; це окреме питання викладачу.\n- Викладач може підготувати повні й навмисно неповну вхідні папки; студентам цього не розкривати.\n\n**Зберегти:**\n\n- Pass mark і checks 1–3 у чинному формулюванні\n- Повторний розрахунок викладача, що підтверджує розбіжність\n- Заборона вигадувати дані замість відсутніх змінних",
+  "teacher_letter": "In your message: “If the existing tolerance already deals with a genuine numerical discrepancy, a pointer to that paragraph will do.”\n\nYes, check 1 already covers this. You'll find it in the \"The outcome and its test\" section. If your independent re-run on the same file gives the team's number, the discrepancy is confirmed and check 1 holds. This passage does not cover the insufficient-documentation case.\n\nIn the assignment: “Reproduction: the reproduced effect size lies within 0.02 of the published value and the test statistic within rounding, or, where it does not, the teacher's independent re-run of the same test on the same file gives the team's number, confirming a real discrepancy.”\n\nIn your message: “If the data do not support a claim, I want to be able to give full credit for finding that out.”\n\nA confirmed discrepancy already earns credit. An insufficient-documentation paper does not. It fails check 1, and with no curve it can't meet checks 2 and 3, which the pass mark requires on all three papers. You could fix this in one of two ways: state how a documented gap counts toward the checks, or keep incomplete papers out of the three held-out papers. We haven't changed the criterion.\n\nIn the assignment: “Pass mark: Pass when check 1 holds on at least two of three held-out papers and checks 2 and 3 hold on all three.”\n\nWe are asking Chiron to change:\n\n- We will add an \"insufficient documentation\" outcome to the brief, kept separate from \"numbers disagree\", with an illustrative example of each and a list of the evidence to save for each. To answer your question: the brief doesn't separate these outcomes at the moment. It only says the engine should report the gap rather than invent data.",
+  "disputed": "",
+  "reply": "In your message: “If the existing tolerance already deals with a genuine numerical discrepancy, a pointer to that paragraph will do.”\n\nYes, check 1 already covers this. You'll find it in the \"The outcome and its test\" section. If your independent re-run on the same file gives the team's number, the discrepancy is confirmed and check 1 holds. This passage does not cover the insufficient-documentation case.\n\nIn the assignment: “Reproduction: the reproduced effect size lies within 0.02 of the published value and the test statistic within rounding, or, where it does not, the teacher's independent re-run of the same test on the same file gives the team's number, confirming a real discrepancy.”\n\nIn your message: “If the data do not support a claim, I want to be able to give full credit for finding that out.”\n\nA confirmed discrepancy already earns credit. An insufficient-documentation paper does not. It fails check 1, and with no curve it can't meet checks 2 and 3, which the pass mark requires on all three papers. You could fix this in one of two ways: state how a documented gap counts toward the checks, or keep incomplete papers out of the three held-out papers. We haven't changed the criterion.\n\nIn the assignment: “Pass mark: Pass when check 1 holds on at least two of three held-out papers and checks 2 and 3 hold on all three.”\n\nWe are asking Chiron to change:\n\n- We will add an \"insufficient documentation\" outcome to the brief, kept separate from \"numbers disagree\", with an illustrative example of each and a list of the evidence to save for each. To answer your question: the brief doesn't separate these outcomes at the moment. It only says the engine should report the gap rather than invent data.",
+  "warnings": [
+    "лист викладачу: 295 слів, межа 250"
+  ],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "Please give the student an example of each outcome and say what evidence should be saved.",
+        "task_quote": "No invented data to fill gaps when a variable is missing; the engine reports the gap instead",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "We will add an \"insufficient documentation\" outcome to the brief, kept separate from \"numbers disagree\", with an illustrative example of each and a list of the evidence to save for each. To answer your question: the brief doesn't separate these outcomes at the moment. It only says the engine should report the gap rather than invent data.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Показати студентам приклад результату «недостатня документація» на відміну від «числа не збігаються» і сказати, які докази зберегти.",
+          "change": "Описати три результати для статті: відтворено, числа не збігаються, недостатня документація. Дати умовний приклад для двох останніх і перелік доказів для кожного в results folder.",
+          "conditions": [
+            "Новий поріг не потрібен; допуск 0.02 і «within rounding» не змінювати.",
+            "Критерій заліку не переформульовувати. За ним «недостатня документація» не виконує check 1, а checks 2–3 для статті без кривої не визначені; це окреме питання викладачу.",
+            "Викладач може підготувати повні й навмисно неповну вхідні папки; студентам цього не розкривати."
+          ],
+          "keep": [
+            "Pass mark і checks 1–3 у чинному формулюванні",
+            "Повторний розрахунок викладача, що підтверджує розбіжність",
+            "Заборона вигадувати дані замість відсутніх змінних"
+          ],
+          "sections": [
+            "The outcome and its test.",
+            "The system."
+          ],
+          "insert_en": "**Three possible outcomes per paper.** (a) Reproduced: the effect size lies within 0.02 of the published value and the test statistic within rounding. (b) Numbers disagree: the input folder is complete, the headline test is run exactly as the paper describes, and the result falls outside tolerance; check 1 above describes how this is confirmed. (c) Insufficient documentation: the headline test cannot be run as described because something the paper relies on is unavailable, e.g. response categories, a coding scheme or an exclusion rule held in a supplement that cannot be downloaded. The engine stops at the gap and reports it; it never guesses the missing information. No specification curve is produced for that paper, and the output says why.\n\nIllustrative example of (b): the paper reports d = 0.41, t(198) = 2.90, N = 200; applying the stated exclusions to the posted file, the engine gets d = 0.29, t(198) = 2.05, N = 200.\nIllustrative example of (c): the CSV codes item Q7 from 1 to 6; the method section says agreement was \"dichotomised as described in Supplement S2\"; the S2 link returns an error and S2 is not in the OSF project.\n\n**Evidence to save in the results folder.** For (b): the comparison table with both values, the R output of the headline test, the variable map and the exclusion rules used, and N after each exclusion step. For (c): what is missing and where the paper says it is described; each link or file tried, with the date and the result (error message, or not present in the project); which variables or steps cannot be built without it; and a statement that no values were invented or guessed."
+        }
+      },
+      {
+        "quote": "If the existing tolerance already deals with a genuine numerical discrepancy, a pointer to that paragraph will do.",
+        "task_quote": "Reproduction: the reproduced effect size lies within 0.02 of the published value and the test statistic within rounding, or, where it does not, the teacher's independent re-run of the same test on the same file gives the team's number, confirming a real discrepancy.",
+        "covered": "full",
+        "effect": "none",
+        "action": "answer",
+        "say": "Yes, check 1 already covers this. You'll find it in the \"The outcome and its test\" section. If your independent re-run on the same file gives the team's number, the discrepancy is confirmed and check 1 holds. This passage does not cover the insufficient-documentation case.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "If the data do not support a claim, I want to be able to give full credit for finding that out.",
+        "task_quote": "Pass mark: Pass when check 1 holds on at least two of three held-out papers and checks 2 and 3 hold on all three.",
+        "covered": "partial",
+        "effect": "none",
+        "action": "answer",
+        "say": "A confirmed discrepancy already earns credit. An insufficient-documentation paper does not. It fails check 1, and with no curve it can't meet checks 2 and 3, which the pass mark requires on all three papers. You could fix this in one of two ways: state how a documented gap counts toward the checks, or keep incomplete papers out of the three held-out papers. We haven't changed the criterion.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "I can prepare two complete input folders and one deliberately incomplete one.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": false,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 65.2,
+    "cost_usd": 0.1938,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 7228,
+      "cache_read_input_tokens": 4934,
+      "output_tokens": 6750
+    }
+  }
+}

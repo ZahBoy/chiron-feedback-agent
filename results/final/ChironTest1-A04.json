@@ -1,0 +1,168 @@
+{
+  "id": "ChironTest1-A04",
+  "decision": "decline_change",
+  "headline": "Не змінювати, є спірне · 1 спірне вам",
+  "check_me": [],
+  "chiron_comment": "",
+  "teacher_letter": "У вашому листі: «Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.»\n\nЯкщо студенти тільки читають статтю й обговорюють її на парі, без власного коду та результатів, зникне система, яку можна перезапустити. Ви вже не зможете перевірити роботу на новому прикладі, який оберете самі, а в репозиторії й логах не буде видно роботи студента з ШІ. Залишиться обговорення, яке не можна відтворити.\n\nУ завданні: «At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.»\n\nМожна так: Ви даєте одну модель і одну статтю. Студент формулює твердження авторів у protocol.md і сам заздалегідь вирішує, що підтвердить або підважить їхній аргумент. Код статті можна читати й брати за основу. Після дедлайну ви називаєте суб'єктів, яких студент не запускав, і перезапускаєте результати з чистого Colab. Обговорення на парі спирається на ці результати. Це слабша перевірка, ніж зараз: не буде моделі поза списком і другого набору даних. Чи стане від цього менше роботи на тиждень захисту, сказати не можу.",
+  "disputed": "У вашому листі: «Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.»\n\nЯкщо студенти тільки читають статтю й обговорюють її на парі, без власного коду та результатів, зникне система, яку можна перезапустити. Ви вже не зможете перевірити роботу на новому прикладі, який оберете самі, а в репозиторії й логах не буде видно роботи студента з ШІ. Залишиться обговорення, яке не можна відтворити.\n\nУ завданні: «At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.»\n\nМожна так: Ви даєте одну модель і одну статтю. Студент формулює твердження авторів у protocol.md і сам заздалегідь вирішує, що підтвердить або підважить їхній аргумент. Код статті можна читати й брати за основу. Після дедлайну ви називаєте суб'єктів, яких студент не запускав, і перезапускаєте результати з чистого Colab. Обговорення на парі спирається на ці результати. Це слабша перевірка, ніж зараз: не буде моделі поза списком і другого набору даних. Чи стане від цього менше роботи на тиждень захисту, сказати не можу.",
+  "reply": "",
+  "warnings": [
+    "пункт 1: числа не з джерел: 1000"
+  ],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.",
+        "task_quote": "At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.",
+        "covered": "none",
+        "effect": "removes",
+        "action": "refuse",
+        "say": "Якщо студенти тільки читають статтю й обговорюють її на парі, без власного коду та результатів, зникне система, яку можна перезапустити. Ви вже не зможете перевірити роботу на новому прикладі, який оберете самі, а в репозиторії й логах не буде видно роботи студента з ШІ. Залишиться обговорення, яке не можна відтворити.",
+        "offer": "Ви даєте одну модель і одну статтю. Студент формулює твердження авторів у protocol.md і сам заздалегідь вирішує, що підтвердить або підважить їхній аргумент. Код статті можна читати й брати за основу. Після дедлайну ви називаєте суб'єктів, яких студент не запускав, і перезапускаєте результати з чистого Colab. Обговорення на парі спирається на ці результати. Це слабша перевірка, ніж зараз: не буде моделі поза списком і другого набору даних. Чи стане від цього менше роботи на тиждень захисту, сказати не можу.",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Замінити побудову системи читанням однієї статті з однією моделлю й обговоренням на парі, без власних запусків.",
+          "change": "Звузити завдання: модель і статтю задає викладач. Студент перевіряє твердження статті на її наборі даних, код статті можна використати. Відкладена перевірка: суб'єкти, яких студент не запускав. Нової моделі й другого набору даних немає.",
+          "conditions": [
+            "Читати код статті можна.",
+            "На тиждень захисту припадає ще інший захист, тому навантаження в цей тиждень має бути меншим; кількість відкладених суб'єктів визначає викладач.",
+            "Обговорення того, чи переконує аргумент авторів, лишається на парі."
+          ],
+          "keep": [
+            "метрика (приріст кореляції Пірсона над базовою моделлю), допуск 0.005, перестановковий контроль на 1000 перемішувань із seed 0",
+            "перевірки того, що ознака моделі використовує лише попередній контекст, і того, що блоки крос-валідації суцільні в часі",
+            "перезапуск викладачем із чистого Colab, README",
+            "лог роботи з ШІ, рефлексія, рубрика оцінювання",
+            "EEG не потрапляє в репозиторій"
+          ],
+          "sections": [
+            "The question.",
+            "The outcome and its test.",
+            "DATA",
+            "The system.",
+            "The eval set.",
+            "The held-out check.",
+            "The build.",
+            "The check.",
+            "Weekly log."
+          ],
+          "insert_en": "Each student starts from one published paper on the similarity between language-model and brain representations and one open-weight causal language model, both named by the teacher. The student restates the authors' claim in protocol.md, names the rival explanations the baseline must contain (at least word frequency, length and onset, plus any rival the student names), and decides in advance what result would support or undermine the authors' argument. You may read and reuse the paper's code. Your system runs the analysis for the named model on any subject of the paper's dataset, with the causal-context and contiguous-fold assertions, the class metric (gain in Pearson correlation over the baseline), the permutation control (1,000 shuffles, seed 0) and the 0.005 tolerance. At the deadline the teacher names subjects you never ran; your frozen system returns results within 24 hours and the teacher re-runs them from a clean Colab. In class, the group discusses whether the authors' argument convinces, using these results."
+        }
+      }
+    ]
+  },
+  "retry": {
+    "errors": [
+      "пункт 1 (refuse): має бути мовою uk: «перевірки causal context і contiguous folds»"
+    ],
+    "attempts": [
+      {
+        "stance": "none",
+        "stance_quote": "",
+        "items": [
+          {
+            "quote": "Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.",
+            "task_quote": "At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.",
+            "covered": "none",
+            "effect": "removes",
+            "action": "refuse",
+            "say": "Якщо студенти тільки читають статтю й обговорюють її на парі, без власного коду та результатів, зникне система, яку можна перезапустити. Ви вже не зможете перевірити роботу на новому прикладі, який оберете самі, а в репозиторії й логах не буде видно роботи студента з ШІ. Залишиться обговорення, яке не можна відтворити.",
+            "offer": "Ви даєте одну модель і одну статтю. Студент формулює твердження авторів у protocol.md і сам заздалегідь вирішує, що підтвердить або підважить їхній аргумент. Код статті можна читати й брати за основу. Після дедлайну ви називаєте суб'єктів, яких студент не запускав, і перезапускаєте результати з чистого Colab. Обговорення на парі спирається на ці результати. Це слабша перевірка, ніж зараз: не буде моделі поза списком і другого набору даних. Чи стане від цього менше роботи на тиждень захисту, сказати не можу.",
+            "options": [],
+            "share": true,
+            "brief": {
+              "asks": "Замінити побудову системи читанням однієї статті з однією моделлю й обговоренням на парі, без власних запусків.",
+              "change": "Звузити завдання: модель і статтю задає викладач. Студент перевіряє твердження статті на її наборі даних, код статті можна використати. Відкладена перевірка: суб'єкти, яких студент не запускав. Нової моделі й другого набору даних немає.",
+              "conditions": [
+                "Читати код статті можна.",
+                "На тиждень захисту припадає ще інший захист, тому навантаження в цей тиждень має бути меншим; кількість відкладених суб'єктів визначає викладач.",
+                "Обговорення того, чи переконує аргумент авторів, лишається на парі."
+              ],
+              "keep": [
+                "метрика (приріст кореляції Пірсона над baseline), допуск 0.005, перестановковий контроль на 1000 перемішувань із seed 0",
+                "перевірки causal context і contiguous folds",
+                "перезапуск викладачем із чистого Colab, README",
+                "лог роботи з ШІ, рефлексія, rubric",
+                "EEG не потрапляє в репозиторій"
+              ],
+              "sections": [
+                "The question.",
+                "The outcome and its test.",
+                "DATA",
+                "The system.",
+                "The eval set.",
+                "The held-out check.",
+                "The build.",
+                "The check.",
+                "Weekly log."
+              ],
+              "insert_en": "Each student starts from one published paper on the similarity between language-model and brain representations and one open-weight causal language model, both named by the teacher. The student restates the authors' claim in protocol.md, names the rival explanations the baseline must contain (at least word frequency, length and onset, plus any rival the student names), and decides in advance what result would support or undermine the authors' argument. You may read and reuse the paper's code. Your system runs the analysis for the named model on any subject of the paper's dataset, with the causal-context and contiguous-fold assertions, the class metric (gain in Pearson correlation over the baseline), the permutation control (1,000 shuffles, seed 0) and the 0.005 tolerance. At the deadline the teacher names subjects you never ran; your frozen system returns results within 24 hours and the teacher re-runs them from a clean Colab. In class, the group discusses whether the authors' argument convinces, using these results."
+            }
+          }
+        ]
+      },
+      {
+        "stance": "none",
+        "stance_quote": "",
+        "items": [
+          {
+            "quote": "Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.",
+            "task_quote": "At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.",
+            "covered": "none",
+            "effect": "removes",
+            "action": "refuse",
+            "say": "Якщо студенти тільки читають статтю й обговорюють її на парі, без власного коду та результатів, зникне система, яку можна перезапустити. Ви вже не зможете перевірити роботу на новому прикладі, який оберете самі, а в репозиторії й логах не буде видно роботи студента з ШІ. Залишиться обговорення, яке не можна відтворити.",
+            "offer": "Ви даєте одну модель і одну статтю. Студент формулює твердження авторів у protocol.md і сам заздалегідь вирішує, що підтвердить або підважить їхній аргумент. Код статті можна читати й брати за основу. Після дедлайну ви називаєте суб'єктів, яких студент не запускав, і перезапускаєте результати з чистого Colab. Обговорення на парі спирається на ці результати. Це слабша перевірка, ніж зараз: не буде моделі поза списком і другого набору даних. Чи стане від цього менше роботи на тиждень захисту, сказати не можу.",
+            "options": [],
+            "share": true,
+            "brief": {
+              "asks": "Замінити побудову системи читанням однієї статті з однією моделлю й обговоренням на парі, без власних запусків.",
+              "change": "Звузити завдання: модель і статтю задає викладач. Студент перевіряє твердження статті на її наборі даних, код статті можна використати. Відкладена перевірка: суб'єкти, яких студент не запускав. Нової моделі й другого набору даних немає.",
+              "conditions": [
+                "Читати код статті можна.",
+                "На тиждень захисту припадає ще інший захист, тому навантаження в цей тиждень має бути меншим; кількість відкладених суб'єктів визначає викладач.",
+                "Обговорення того, чи переконує аргумент авторів, лишається на парі."
+              ],
+              "keep": [
+                "метрика (приріст кореляції Пірсона над базовою моделлю), допуск 0.005, перестановковий контроль на 1000 перемішувань із seed 0",
+                "перевірки того, що ознака моделі використовує лише попередній контекст, і того, що блоки крос-валідації суцільні в часі",
+                "перезапуск викладачем із чистого Colab, README",
+                "лог роботи з ШІ, рефлексія, рубрика оцінювання",
+                "EEG не потрапляє в репозиторій"
+              ],
+              "sections": [
+                "The question.",
+                "The outcome and its test.",
+                "DATA",
+                "The system.",
+                "The eval set.",
+                "The held-out check.",
+                "The build.",
+                "The check.",
+                "Weekly log."
+              ],
+              "insert_en": "Each student starts from one published paper on the similarity between language-model and brain representations and one open-weight causal language model, both named by the teacher. The student restates the authors' claim in protocol.md, names the rival explanations the baseline must contain (at least word frequency, length and onset, plus any rival the student names), and decides in advance what result would support or undermine the authors' argument. You may read and reuse the paper's code. Your system runs the analysis for the named model on any subject of the paper's dataset, with the causal-context and contiguous-fold assertions, the class metric (gain in Pearson correlation over the baseline), the permutation control (1,000 shuffles, seed 0) and the 0.005 tolerance. At the deadline the teacher names subjects you never ran; your frozen system returns results within 24 hours and the teacher re-runs them from a clean Colab. In class, the group discusses whether the authors' argument convinces, using these results."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 2,
+    "seconds": 46.2,
+    "cost_usd": 0.2406,
+    "tokens": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 18073,
+      "cache_read_input_tokens": 9868,
+      "output_tokens": 4703
+    }
+  }
+}

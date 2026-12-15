@@ -1,0 +1,82 @@
+{
+  "id": "ChironTest1-A01",
+  "decision": "revise",
+  "headline": "Доопрацювати · 1 правка Хірону",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest1-A01. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Дати маленьку стартову конфігурацію для CPU, щоб на першій парі отримати чесний результат для небаченої людини.\n\nЩо змінити: Додати в The build стартову конфігурацію: що встановити, датасет, суб'єкти для навчання, цільовий суб'єкт, простий конвеєр, сід, контроль. Позначити її як reserved worked example і виключити з контрольних пар.\n\nДе: The build; The eval set; The held-out check\n\nВставка англійською:\n\n> Starter configuration (illustrative warm-up, not a template for your protocol). Goal for the first session: one honest score for a person the model never saw. A 'new person' is the target subject: none of their trials enters training. Install: pip install moabb (this also installs MNE and scikit-learn); MOABB downloads the recordings the first time you use them, and nothing else needs to be downloaded by hand. Dataset: BNCI2014_001, paradigm LeftRightImagery (two classes), first session only. Training subjects: 1-4. Target subject: 5. Pipeline: CSP (4 components) + LDA, seed 42. Output: the chance-referenced score on subject 5 plus the shuffled-label control. This pair is the reserved worked example: it is excluded from your eval set and is never used as a held-out pair. Once it runs, widen it under your own framing, measures and grid in protocol.md.\n\n**Умови:**\n\n- Проєкт дають за умови, що на першій парі буде хоча б один чесний результат для небаченої людини.\n- Мета до 20 хв, але час ніхто не вимірював: викладачка перевірить сама одним прогоном перед заняттям; якщо довше, зменшити кількість суб'єктів для навчання.\n- На пробі багато часу пішло на те, що качати, що вже є в пакеті і що таке «нова людина»: це треба пояснити.\n- Стартова конфігурація не може бути єдиним варіантом для захисту.\n\n**Зберегти:**\n\n- Формулювання, метрики, сітку та критерії студент обирає сам і фіксує заздалегідь у protocol.md\n- Контрольні пари обирає викладач, повторний запуск і поріг заліку не змінюються\n- Захист на контрольній парі, яку називає викладач",
+  "teacher_letter": "Просимо Хірона змінити:\n\n- У розділ The build додамо невелику стартову конфігурацію для CPU. Вона пояснить, що треба встановити, і дасть результат для людини, якої модель не бачила, разом із контролем. Її позначимо як розминку. Ця пара не потрапить ні в набір для тренування, ні в контрольні пари. На захисті студент усе одно запускає пару, яку називаєте ви. Чи вкладається вона у 20 хвилин, покаже ваш пробний прогін.",
+  "disputed": "",
+  "reply": "Просимо Хірона змінити:\n\n- У розділ The build додамо невелику стартову конфігурацію для CPU. Вона пояснить, що треба встановити, і дасть результат для людини, якої модель не бачила, разом із контролем. Її позначимо як розминку. Ця пара не потрапить ні в набір для тренування, ні в контрольні пари. На захисті студент усе одно запускає пару, яку називаєте ви. Чи вкладається вона у 20 хвилин, покаже ваш пробний прогін.",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "Напишіть, будь ласка, з якої маленької конфігурації стартувати на CPU.",
+        "task_quote": "choose the eval pairs, load them through MOABB, write the leakage guard and run one measure within subject and across subjects on one dataset with the control",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "У розділ The build додамо невелику стартову конфігурацію для CPU. Вона пояснить, що треба встановити, і дасть результат для людини, якої модель не бачила, разом із контролем. Її позначимо як розминку. Ця пара не потрапить ні в набір для тренування, ні в контрольні пари. На захисті студент усе одно запускає пару, яку називаєте ви. Чи вкладається вона у 20 хвилин, покаже ваш пробний прогін.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Дати маленьку стартову конфігурацію для CPU, щоб на першій парі отримати чесний результат для небаченої людини.",
+          "change": "Додати в The build стартову конфігурацію: що встановити, датасет, суб'єкти для навчання, цільовий суб'єкт, простий конвеєр, сід, контроль. Позначити її як reserved worked example і виключити з контрольних пар.",
+          "conditions": [
+            "Проєкт дають за умови, що на першій парі буде хоча б один чесний результат для небаченої людини.",
+            "Мета до 20 хв, але час ніхто не вимірював: викладачка перевірить сама одним прогоном перед заняттям; якщо довше, зменшити кількість суб'єктів для навчання.",
+            "На пробі багато часу пішло на те, що качати, що вже є в пакеті і що таке «нова людина»: це треба пояснити.",
+            "Стартова конфігурація не може бути єдиним варіантом для захисту."
+          ],
+          "keep": [
+            "Формулювання, метрики, сітку та критерії студент обирає сам і фіксує заздалегідь у protocol.md",
+            "Контрольні пари обирає викладач, повторний запуск і поріг заліку не змінюються",
+            "Захист на контрольній парі, яку називає викладач"
+          ],
+          "sections": [
+            "The build",
+            "The eval set",
+            "The held-out check"
+          ],
+          "insert_en": "Starter configuration (illustrative warm-up, not a template for your protocol). Goal for the first session: one honest score for a person the model never saw. A 'new person' is the target subject: none of their trials enters training. Install: pip install moabb (this also installs MNE and scikit-learn); MOABB downloads the recordings the first time you use them, and nothing else needs to be downloaded by hand. Dataset: BNCI2014_001, paradigm LeftRightImagery (two classes), first session only. Training subjects: 1-4. Target subject: 5. Pipeline: CSP (4 components) + LDA, seed 42. Output: the chance-referenced score on subject 5 plus the shuffled-label control. This pair is the reserved worked example: it is excluded from your eval set and is never used as a held-out pair. Once it runs, widen it under your own framing, measures and grid in protocol.md."
+        }
+      },
+      {
+        "quote": "Можу сама один раз прогнати її перед заняттям.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 41.2,
+    "cost_usd": 0.1505,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 8380,
+      "cache_read_input_tokens": 4934,
+      "output_tokens": 4124
+    }
+  }
+}

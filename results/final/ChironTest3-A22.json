@@ -1,0 +1,97 @@
+{
+  "id": "ChironTest3-A22",
+  "decision": "revise",
+  "headline": "Доопрацювати · 1 правка Хірону, 1 відповідь вам",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest3-A22. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Показати на прикладі однієї країни, як працює back-cast.\n\nЩо змінити: Після опису перевірки (2) Back-cast додати умовний приклад на вигаданій країні: яку хвилю сховано, що записано до її відкриття, що з чим порівнюється.\n\nДе: The outcome and its test\n\nВставка англійською:\n\n> Worked example of the back-cast (illustrative: the country and all numbers are invented, not survey values). Take Country X with four waves in the joint file: 1990, 1999, 2008 and 2017. The latest wave, 2017, is hidden: the data reader drops every 2017 row before any computation. Using only 1990, 1999 and 2008, the system projects each measure to 2017 with the same method it uses for 2036 and writes the forecast to the back-cast table, for example attendance at least monthly: central 24%, range 19–29%. Only then does it compute the observed 2017 value from the extracts, say 22%, and print it next to the forecast: covered, error −2 points (observed minus central), range width 10 points. The same is done for believing and belonging.\n\n**Умови:**\n\n- Країна й числа вигадані й позначені як illustrative, щоб не збігатися з жодною контрольною країною чи реальними даними.\n- Викладач поки не розсилає завдання групі.\n\n**Зберегти:**\n\n- Три перевірки й поріг заліку без змін.\n- Контрольну країну обирає викладач після дедлайну.\n- Вимогу не допускати витоку даних останньої хвилі.",
+  "teacher_letter": "У вашому листі: «За що конкретно я сьогодні поставлю бал? До 2036-го ми обоє не чекатимемо :)»\n\nПрогноз на 2036 рік серед умов заліку немає. Залік у розділі «The outcome and its test» дають за три речі. Перша: ви самі перераховуєте три числа з файлу опитування. Друга: back-cast, тобто прогноз останньої хвилі, яка вже є в даних, має влучити в діапазон щонайменше для двох показників із трьох. Третя: на країні з однією хвилею система має відмовити.\n\nУ завданні: «Pass mark: Pass (at least 10/20) when all three recomputed numbers fall inside the sampling interval the student reports, the back-cast range covers the observed latest-wave value for at least two of the three measures and the range width is printed, and the single-wave country produces a refusal, not a number.»\n\nПросимо Хірона змінити:\n\n- Back-cast зараз описано лише загально, без прикладу на одній країні. Ми додамо умовний покроковий приклад: яку хвилю система ховає, що записує в таблицю back-cast до того, як прочитає цю хвилю, і з чим потім порівнює.",
+  "disputed": "",
+  "reply": "У вашому листі: «За що конкретно я сьогодні поставлю бал? До 2036-го ми обоє не чекатимемо :)»\n\nПрогноз на 2036 рік серед умов заліку немає. Залік у розділі «The outcome and its test» дають за три речі. Перша: ви самі перераховуєте три числа з файлу опитування. Друга: back-cast, тобто прогноз останньої хвилі, яка вже є в даних, має влучити в діапазон щонайменше для двох показників із трьох. Третя: на країні з однією хвилею система має відмовити.\n\nУ завданні: «Pass mark: Pass (at least 10/20) when all three recomputed numbers fall inside the sampling interval the student reports, the back-cast range covers the observed latest-wave value for at least two of the three measures and the range width is printed, and the single-wave country produces a refusal, not a number.»\n\nПросимо Хірона змінити:\n\n- Back-cast зараз описано лише загально, без прикладу на одній країні. Ми додамо умовний покроковий приклад: яку хвилю система ховає, що записує в таблицю back-cast до того, як прочитає цю хвилю, і з чим потім порівнює.",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "За що конкретно я сьогодні поставлю бал? До 2036-го ми обоє не чекатимемо :)",
+        "task_quote": "Pass mark: Pass (at least 10/20) when all three recomputed numbers fall inside the sampling interval the student reports, the back-cast range covers the observed latest-wave value for at least two of the three measures and the range width is printed, and the single-wave country produces a refusal, not a number.",
+        "covered": "full",
+        "effect": "none",
+        "action": "answer",
+        "say": "Прогноз на 2036 рік серед умов заліку немає. Залік у розділі «The outcome and its test» дають за три речі. Перша: ви самі перераховуєте три числа з файлу опитування. Друга: back-cast, тобто прогноз останньої хвилі, яка вже є в даних, має влучити в діапазон щонайменше для двох показників із трьох. Третя: на країні з однією хвилею система має відмовити.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Можете на прикладі однієї країни буквально написати, яку хвилю він ховає, що записує до її відкриття і що потім порівнює? Якщо це вже є, просто покажіть де.",
+        "task_quote": "(2) Back-cast: the system hides the latest wave, forecasts it from earlier waves, and prints the forecast range next to the observed value for each of the three measures.",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "Back-cast зараз описано лише загально, без прикладу на одній країні. Ми додамо умовний покроковий приклад: яку хвилю система ховає, що записує в таблицю back-cast до того, як прочитає цю хвилю, і з чим потім порівнює.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Показати на прикладі однієї країни, як працює back-cast.",
+          "change": "Після опису перевірки (2) Back-cast додати умовний приклад на вигаданій країні: яку хвилю сховано, що записано до її відкриття, що з чим порівнюється.",
+          "conditions": [
+            "Країна й числа вигадані й позначені як illustrative, щоб не збігатися з жодною контрольною країною чи реальними даними.",
+            "Викладач поки не розсилає завдання групі."
+          ],
+          "keep": [
+            "Три перевірки й поріг заліку без змін.",
+            "Контрольну країну обирає викладач після дедлайну.",
+            "Вимогу не допускати витоку даних останньої хвилі."
+          ],
+          "sections": [
+            "The outcome and its test"
+          ],
+          "insert_en": "Worked example of the back-cast (illustrative: the country and all numbers are invented, not survey values). Take Country X with four waves in the joint file: 1990, 1999, 2008 and 2017. The latest wave, 2017, is hidden: the data reader drops every 2017 row before any computation. Using only 1990, 1999 and 2008, the system projects each measure to 2017 with the same method it uses for 2036 and writes the forecast to the back-cast table, for example attendance at least monthly: central 24%, range 19–29%. Only then does it compute the observed 2017 value from the extracts, say 22%, and print it next to the forecast: covered, error −2 points (observed minus central), range width 10 points. The same is done for believing and belonging."
+        }
+      },
+      {
+        "quote": "Поки що не розсилаю групі.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 35.6,
+    "cost_usd": 0.1274,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 6868,
+      "cache_read_input_tokens": 4934,
+      "output_tokens": 3575
+    }
+  }
+}
