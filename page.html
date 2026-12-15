@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Відгук на завдання Хірона</title>
+<style>
+:root{--ink:#1d2a2f;--soft:#5b6b71;--line:#d5dddd;--bg:#f3f6f5;--card:#fff;--go:#0b6b57;--stop:#9a4a12;--warn:#fff3cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;display:grid;grid-template-columns:270px minmax(0,1fr);min-height:100vh}
+nav{border-right:1px solid var(--line);padding:16px 10px;overflow:auto;height:100vh;position:sticky;top:0;background:var(--card)}
+nav button{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 10px;border-radius:8px;font:inherit;font-size:14px;color:inherit;cursor:pointer}
+nav button small{display:block;color:var(--soft)}
+nav button:hover{background:var(--bg)}
+nav button[aria-current=true]{background:#dcebe7;font-weight:600}
+main{padding:24px 28px;max-width:1240px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:0 0 12px}
+.sum{color:var(--soft);margin:2px 0 18px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+.go h2{color:var(--go)}.stop h2{color:var(--stop)}
+blockquote{margin:0 0 10px;font-weight:600}
+.f{margin:10px 0 0}.f b{display:block;font-size:13px;color:var(--soft);font-weight:600}
+.f ul{margin:0;padding-left:20px}.en{white-space:pre-wrap;background:var(--bg);padding:8px 10px;border-radius:6px;font-size:14px}
+textarea{width:100%;min-height:92px;font:inherit;padding:8px 10px;border:1px solid #9fb0b0;border-radius:6px;resize:vertical;color:inherit;background:#fff}
+.b{font:inherit;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid var(--go);background:var(--go);color:#fff;cursor:pointer;margin-top:10px}
+.b.alt{background:#fff;color:var(--go)}.b:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+.warn{background:var(--warn);border-radius:8px;padding:10px 14px;margin-bottom:16px}
+.muted{color:var(--soft)}.done{border-left:4px solid var(--go)}
+.foot{color:var(--soft);font-size:14px;margin-top:8px}
+label.pick{display:flex;gap:10px;align-items:flex-start}label.pick input{width:18px;height:18px;margin-top:4px;flex:none}
+@media(max-width:900px){body{display:block}nav{height:190px;position:static;border:0;border-bottom:1px solid var(--line)}.cols{grid-template-columns:1fr}main{padding:16px}}
+</style>
+<nav id="nav" aria-label="Завдання"></nav>
+<main id="main">Завантаження…</main>
+<script>
+const EFFECT={none:"без змін",weakens:"слабшає",removes:"зникає"};
+let cases=[],cur=0,message="";
+// All texts go in as text nodes, so nothing from a feedback can become markup.
+function el(tag,props={},...kids){const e=Object.assign(document.createElement(tag),props);e.append(...kids.filter(k=>k!=null&&k!==""));return e}
+function field(name,value){
+  if(!value||!value.length)return null;
+  const body=Array.isArray(value)?el("ul",{},...value.map(v=>el("li",{},v))):el("div",{},value);
+  return el("div",{className:"f"},el("b",{},name),body);
+}
+async function send(path,data){
+  const c=cases[cur];
+  try{
+    const r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:c.id,...data})});
+    const j=await r.json();
+    if(!r.ok)throw Error(j.error);
+    c.events=j.events;
+    message=j.file?"Коментар записано у "+j.file:"Збережено.";
+    draw();
+  }catch(e){const box=document.getElementById("err");box.textContent="Не вдалося: "+e.message+". Введене не зникло, спробуйте ще раз.";box.hidden=false}
+}
+function left(c,ev){
+  const agreed=new Set(ev.filter(e=>e.event==="agreed").map(e=>e.item)),passed=new Set(ev.filter(e=>e.event==="passed").map(e=>e.item));
+  const box=el("section",{className:"go"},el("h2",{},"Можна зробити зараз")),open=[];
+  c.answer.items.forEach((it,n)=>{
+    if(!(it.action==="change"||(it.action==="refuse"&&agreed.has(n))))return;
+    const b=it.brief,quote="«"+it.quote+"»";
+    if(!it.share){box.append(el("div",{className:"card"},el("blockquote",{},quote),"Тут є приватна обставина. Хірону не передаємо, вирішіть самі."));return}
+    if(passed.has(n)){const ed=ev.findLast(e=>e.event==="edited"&&e.item===n);
+      box.append(el("div",{className:"card done"},el("blockquote",{},quote),field("Передано Хірону",ed?ed.teacher_text:b.change)));return}
+    const tick=el("input",{type:"checkbox",checked:agreed.has(n)||(it.effect==="none"&&!c.check_me.length)});
+    const text=el("textarea",{value:b.change}),hint=el("div",{className:"muted",hidden:true},"Передамо з позначкою «система не перевіряла», без англійської вставки.");
+    text.setAttribute("aria-label","Що зміниться");
+    text.oninput=()=>{hint.hidden=text.value.trim()===b.change.trim()};
+    open.push({n,tick,text});
+    box.append(el("div",{className:"card"},el("label",{className:"pick"},tick,el("blockquote",{},quote)),
+      el("div",{className:"f"},el("b",{},"Що зміниться (можна редагувати)"),text,hint),
+      field("Де",b.sections.join("; ")),
+      b.insert_en.trim()?el("div",{className:"f"},el("b",{},"Вставка в завдання"),el("div",{className:"en"},b.insert_en)):null,
+      field("Умови",b.conditions),field("Зберегти",b.keep),
+      field("Перевірка на новому прикладі",agreed.has(n)?"збережено в погодженому варіанті":EFFECT[it.effect])));
+  });
+  if(open.length){
+    const go=el("button",{className:"b"},"Передати Хірону вибране");
+    const sync=()=>{go.disabled=!open.some(o=>o.tick.checked)};
+    open.forEach(o=>o.tick.onchange=sync);sync();
+    go.onclick=()=>send("/api/pass",{items:Object.fromEntries(open.filter(o=>o.tick.checked).map(o=>[o.n,o.text.value]))});
+    box.append(go);
+  }else if(box.children.length===1)box.append(el("p",{className:"muted"},"Поки передавати нічого."));
+  return box;
+}
+function right(c,ev){
+  const agreed=new Set(ev.filter(e=>e.event==="agreed").map(e=>e.item)),box=el("section",{className:"stop"},el("h2",{},"Спірне"));
+  const answerBox=(n,options=[])=>{
+    const saved=ev.findLast(e=>e.event==="replied"&&e.item===n),t=el("textarea",{value:saved?saved.teacher_text:""});
+    t.setAttribute("aria-label","Ваша відповідь");
+    return el("div",{className:"f"},...options.map(o=>{const b=el("button",{className:"b alt"},o.answer);b.onclick=()=>{t.value=o.answer;t.focus()};return el("div",{},b,el("div",{className:"muted"},"Тоді: "+o.then))}),
+      el("b",{},saved?"Ваша відповідь (збережено)":"Ваша відповідь"),t,
+      Object.assign(el("button",{className:"b alt"},"Зберегти відповідь"),{onclick:()=>send("/api/reply",{item:n,text:t.value})}));
+  };
+  c.answer.items.forEach((it,n)=>{
+    if(it.action==="refuse"&&!agreed.has(n)){
+      const card=el("div",{className:"card"},el("blockquote",{},"«"+it.quote+"»"),field("Що втратиться",it.say),field("У завданні",it.task_quote?"«"+it.task_quote.replace(/\*\*|`/g,"")+"»":""),field("Можна так",it.offer));
+      if(it.offer.trim()&&it.share)card.append(Object.assign(el("button",{className:"b"},"Погоджуюсь на цей варіант"),{onclick:()=>send("/api/agree",{item:n})}));
+      card.append(answerBox(n));box.append(card);
+    }
+    if(it.action==="ask")box.append(el("div",{className:"card"},el("blockquote",{},"«"+it.quote+"»"),field("Питання",it.say),answerBox(n,it.options)));
+  });
+  if(box.children.length===1)box.append(c.disputed&&!agreed.size?el("div",{className:"card"},c.disputed,answerBox(null)):el("p",{className:"muted"},"Спірного немає."));
+  return box;
+}
+function draw(){
+  const c=cases[cur],ev=c.events,closed=c.decision.startsWith("closed_");
+  nav.replaceChildren(...cases.map((x,i)=>{const b=el("button",{},x.id,el("small",{},x.headline));b.setAttribute("aria-current",i===cur);b.onclick=()=>{cur=i;message="";draw();scrollTo(0,0)};return b}));
+  const notes=c.answer.items.filter(it=>it.action==="note").map(it=>"«"+it.quote+"»"+(it.share?"":" (Хірону не передаємо)"));
+  const err=el("div",{id:"err",className:"warn",hidden:true});err.setAttribute("role","alert");
+  main.replaceChildren(...[el("h1",{},c.id),el("p",{className:"sum"},c.headline),err,
+    message?el("div",{className:"card done"},message):null,
+    c.check_me.length?el("div",{className:"warn"},el("strong",{},"Перевірте самі"),el("ul",{},...c.check_me.map(s=>el("li",{},s)))):null,
+    c.reply?el("div",{className:"card",style:"white-space:pre-line"},closed?null:el("h2",{},"Відповідь"),c.reply):null,
+    closed||c.decision==="answer_only"?null:el("div",{className:"cols"},left(c,ev),right(c,ev)),
+    notes.length?el("div",{className:"card"},field("Взяли до відома",notes)):null,
+    el("p",{className:"foot"},"Справжнього Хірона тут немає: кнопка записує готовий коментар у файл.")].filter(Boolean));
+}
+const nav=document.getElementById("nav"),main=document.getElementById("main");
+fetch("/api/cases").then(r=>r.json()).then(d=>{cases=d;draw()}).catch(()=>{main.textContent="Сервер не відповідає. Запустіть python page.py ще раз."});
+</script>
+</html>
