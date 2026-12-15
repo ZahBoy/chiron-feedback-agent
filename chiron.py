@@ -19,8 +19,8 @@ def write(path, text):
 
 
 def version():
-    """Hash of prompt, schema, logic and model; one run folder holds one version."""
-    parts = [read(ROOT / name) for name in ("prompt.md", "schema.json", "logic.py")] + [MODEL]
+    """Hash of prompt, schema, logic, CHIRON.md and model; one run folder holds one version."""
+    parts = [read(ROOT / name) for name in ("prompt.md", "schema.json", "logic.py", "CHIRON.md")] + [MODEL]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()[:12]
 
 

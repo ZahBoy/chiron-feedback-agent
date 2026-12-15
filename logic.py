@@ -177,7 +177,8 @@ def soft_warnings(answer, sources, feedback, case_id, letter_words, comment_word
             out.append(f"пункт {i}: немає прийнятного варіанта")
         if has_quote(it["quote"], foreign):
             out.append(f"пункт {i}: цитата з частини про інше завдання")
-        text = json.dumps([it["say"], it["offer"], it["options"], it["brief"]], ensure_ascii=False)
+        brief = {k: v for k, v in (it["brief"] or {}).items() if k != "insert_en"}  # its numbers are marked illustrative
+        text = json.dumps([it["say"], it["offer"], it["options"], brief], ensure_ascii=False)
         unknown = numbers(text) - numbers(sources)
         if unknown:
             out.append(f"пункт {i}: числа не з джерел: {', '.join(sorted(unknown))}")
