@@ -1,0 +1,225 @@
+{
+  "id": "NEW-6",
+  "decision": "decline_change",
+  "headline": "Не змінювати, є спірне · 2 спірні вам",
+  "check_me": [],
+  "chiron_comment": "",
+  "teacher_letter": "У вашому листі: «Щоб команди не застрягали на підготовці даних, дозвольте їм завантажувати файл опитування прямо в Gemini, нехай сам рахує зважені середні.»\n\nЗавдання прямо забороняє передавати в чат рядки з відповідями респондентів, і анонімність цієї заборони не скасовує. До того ж середні, які Gemini порахує в розмові, неможливо отримати знову з чистого клону. Тоді перевірка повторним запуском і захист втратять сенс, а зважування більше не буде кодом самої команди.\n\nУ завданні: «Respondent-level rows never enter the repository or the chat»\n\nМожна так: Щоб команди не застрягали, дозволимо давати Gemini документацію змінних, абзац з інструкції ESS про ваги, назви стовпців і кілька вигаданих рядків з такою самою структурою. Gemini пише й налагоджує R-код, що рахує зважені середні, а запускається цей код на комп'ютері студента. Звірка в Jamovi і повторний запуск з чистого клону лишаються без змін.\n\nУ вашому листі: «І щотижневі вивантаження розмов приберіть, я їх однаково не читатиму, вистачить одного абзацу наприкінці про те, як користувалися ШІ.»\n\nРубрику виставляють саме за сирими вивантаженнями розмов. З одного абзацу наприкінці не видно, що студент доручав ШІ, що перевіряв і як виправляв помилки. Тоді за критеріями декомпозиції, контексту, перевірки й виправлення помилок не буде за чим оцінювати.\n\nУ завданні: «Raw AI session exports (a Gemini share link copied into a text file, or the full conversation copied verbatim), one file per session per student as it happens, plus a half-page individual note: what I did, what broke, what I checked and against what.»\n\nМожна так: Вивантаження лишаються в репозиторії, але вам їх читати не треба. Щотижня їх читає Хірон і надсилає вам короткий підсумок за рубрикою, а ви переглядаєте лише ті сесії, які він позначить. Ваш абзац про те, як студенти користувалися ШІ, додамо до фінальної рефлексії.",
+  "disputed": "У вашому листі: «Щоб команди не застрягали на підготовці даних, дозвольте їм завантажувати файл опитування прямо в Gemini, нехай сам рахує зважені середні.»\n\nЗавдання прямо забороняє передавати в чат рядки з відповідями респондентів, і анонімність цієї заборони не скасовує. До того ж середні, які Gemini порахує в розмові, неможливо отримати знову з чистого клону. Тоді перевірка повторним запуском і захист втратять сенс, а зважування більше не буде кодом самої команди.\n\nУ завданні: «Respondent-level rows never enter the repository or the chat»\n\nМожна так: Щоб команди не застрягали, дозволимо давати Gemini документацію змінних, абзац з інструкції ESS про ваги, назви стовпців і кілька вигаданих рядків з такою самою структурою. Gemini пише й налагоджує R-код, що рахує зважені середні, а запускається цей код на комп'ютері студента. Звірка в Jamovi і повторний запуск з чистого клону лишаються без змін.\n\nУ вашому листі: «І щотижневі вивантаження розмов приберіть, я їх однаково не читатиму, вистачить одного абзацу наприкінці про те, як користувалися ШІ.»\n\nРубрику виставляють саме за сирими вивантаженнями розмов. З одного абзацу наприкінці не видно, що студент доручав ШІ, що перевіряв і як виправляв помилки. Тоді за критеріями декомпозиції, контексту, перевірки й виправлення помилок не буде за чим оцінювати.\n\nУ завданні: «Raw AI session exports (a Gemini share link copied into a text file, or the full conversation copied verbatim), one file per session per student as it happens, plus a half-page individual note: what I did, what broke, what I checked and against what.»\n\nМожна так: Вивантаження лишаються в репозиторії, але вам їх читати не треба. Щотижня їх читає Хірон і надсилає вам короткий підсумок за рубрикою, а ви переглядаєте лише ті сесії, які він позначить. Ваш абзац про те, як студенти користувалися ШІ, додамо до фінальної рефлексії.",
+  "reply": "",
+  "warnings": [
+    "лист викладачу: 285 слів, межа 250"
+  ],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "Щоб команди не застрягали на підготовці даних, дозвольте їм завантажувати файл опитування прямо в Gemini, нехай сам рахує зважені середні.",
+        "task_quote": "Respondent-level rows never enter the repository or the chat",
+        "covered": "none",
+        "effect": "removes",
+        "action": "refuse",
+        "say": "Завдання прямо забороняє передавати в чат рядки з відповідями респондентів, і анонімність цієї заборони не скасовує. До того ж середні, які Gemini порахує в розмові, неможливо отримати знову з чистого клону. Тоді перевірка повторним запуском і захист втратять сенс, а зважування більше не буде кодом самої команди.",
+        "offer": "Щоб команди не застрягали, дозволимо давати Gemini документацію змінних, абзац з інструкції ESS про ваги, назви стовпців і кілька вигаданих рядків з такою самою структурою. Gemini пише й налагоджує R-код, що рахує зважені середні, а запускається цей код на комп'ютері студента. Звірка в Jamovi і повторний запуск з чистого клону лишаються без змін.",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Полегшити командам підготовку даних, щоб ШІ допомагав рахувати зважені середні.",
+          "change": "Додати в AI may дозвіл давати ШІ документацію, правило зважування, назви стовпців і вигадані рядки, щоб він писав R-код для зважування; сам код запускається локально.",
+          "conditions": [
+            "Рядки респондентів не потрапляють ні в чат, ні в репозиторій."
+          ],
+          "keep": [
+            "Заборона передавати рядки респондентів у чат і репозиторій",
+            "Звірка зваженого середнього в Jamovi",
+            "Повторний запуск з чистого клону до двох знаків",
+            "Series builder як R-код команди"
+          ],
+          "sections": [
+            "The rails."
+          ],
+          "insert_en": "To get past data preparation, you may give the AI the ESS variable documentation, the weighting guide paragraph, the column names of your downloaded file and a few made-up rows with the same columns (illustrative only, never real respondents); the AI writes and debugs the R code that computes the weighted means, and that code runs on your own machine."
+        }
+      },
+      {
+        "quote": "І щотижневі вивантаження розмов приберіть, я їх однаково не читатиму, вистачить одного абзацу наприкінці про те, як користувалися ШІ.",
+        "task_quote": "Raw AI session exports (a Gemini share link copied into a text file, or the full conversation copied verbatim), one file per session per student as it happens, plus a half-page individual note: what I did, what broke, what I checked and against what.",
+        "covered": "none",
+        "effect": "removes",
+        "action": "refuse",
+        "say": "Рубрику виставляють саме за сирими вивантаженнями розмов. З одного абзацу наприкінці не видно, що студент доручав ШІ, що перевіряв і як виправляв помилки. Тоді за критеріями декомпозиції, контексту, перевірки й виправлення помилок не буде за чим оцінювати.",
+        "offer": "Вивантаження лишаються в репозиторії, але вам їх читати не треба. Щотижня їх читає Хірон і надсилає вам короткий підсумок за рубрикою, а ви переглядаєте лише ті сесії, які він позначить. Ваш абзац про те, як студенти користувалися ШІ, додамо до фінальної рефлексії.",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Не вимагати від викладача читати щотижневі вивантаження і додати фінальний абзац про використання ШІ.",
+          "change": "Читачем вивантажень зробити Хірона, який щотижня дає викладачу підсумок за рубрикою; викладач лише вибірково переглядає позначені сесії. У фінальну рефлексію додати абзац про використання ШІ.",
+          "conditions": [
+            "Викладач не читатиме вивантаження щотижня."
+          ],
+          "keep": [
+            "Сирі вивантаження кожної сесії у репозиторії",
+            "Щотижнева половина сторінки нотатки",
+            "Рубрика оцінювання за логом",
+            "Шкала оцінок «повністю / наполовину / нічого» для логу"
+          ],
+          "sections": [
+            "Weekly log.",
+            "The hand-in.",
+            "The check."
+          ],
+          "insert_en": "Read by: Chiron, which reads every export and sends the instructor a weekly summary against the rubric; the instructor spot-checks the sessions Chiron flags.\n\nReflection: A weekly half-page individual note written without AI, and a final one-page individual reflection: what went wrong, how the approach changed, why the final forecaster is better than the first, ending with one paragraph on how you used AI."
+        }
+      }
+    ]
+  },
+  "retry": {
+    "errors": [
+      "пункт 2 (refuse): має бути мовою uk: «Шкала Full / half / none»"
+    ],
+    "attempts": [
+      {
+        "stance": "none",
+        "stance_quote": "",
+        "items": [
+          {
+            "quote": "Щоб команди не застрягали на підготовці даних, дозвольте їм завантажувати файл опитування прямо в Gemini, нехай сам рахує зважені середні.",
+            "task_quote": "Respondent-level rows never enter the repository or the chat",
+            "covered": "none",
+            "effect": "removes",
+            "action": "refuse",
+            "say": "Завдання прямо забороняє передавати в чат рядки з відповідями респондентів, і анонімність цієї заборони не скасовує. До того ж середні, які Gemini порахує в розмові, неможливо отримати знову з чистого клону. Тоді перевірка повторним запуском і захист втратять сенс, а зважування більше не буде кодом самої команди.",
+            "offer": "Щоб команди не застрягали, дозволимо давати Gemini документацію змінних, абзац з інструкції ESS про ваги, назви стовпців і кілька вигаданих рядків з такою самою структурою. Gemini пише й налагоджує R-код, що рахує зважені середні, а запускається цей код на комп'ютері студента. Звірка в Jamovi і повторний запуск з чистого клону лишаються без змін.",
+            "options": [],
+            "share": true,
+            "brief": {
+              "asks": "Полегшити командам підготовку даних, щоб ШІ допомагав рахувати зважені середні.",
+              "change": "Додати в AI may дозвіл давати ШІ документацію, правило зважування, назви стовпців і вигадані рядки, щоб він писав R-код для зважування; сам код запускається локально.",
+              "conditions": [
+                "Рядки респондентів не потрапляють ні в чат, ні в репозиторій."
+              ],
+              "keep": [
+                "Заборона передавати рядки респондентів у чат і репозиторій",
+                "Звірка зваженого середнього в Jamovi",
+                "Повторний запуск з чистого клону до двох знаків",
+                "Series builder як R-код команди"
+              ],
+              "sections": [
+                "The rails."
+              ],
+              "insert_en": "To get past data preparation, you may give the AI the ESS variable documentation, the weighting guide paragraph, the column names of your downloaded file and a few made-up rows with the same columns (illustrative only, never real respondents); the AI writes and debugs the R code that computes the weighted means, and that code runs on your own machine."
+            }
+          },
+          {
+            "quote": "І щотижневі вивантаження розмов приберіть, я їх однаково не читатиму, вистачить одного абзацу наприкінці про те, як користувалися ШІ.",
+            "task_quote": "Raw AI session exports (a Gemini share link copied into a text file, or the full conversation copied verbatim), one file per session per student as it happens, plus a half-page individual note: what I did, what broke, what I checked and against what.",
+            "covered": "none",
+            "effect": "removes",
+            "action": "refuse",
+            "say": "Рубрику виставляють саме за сирими вивантаженнями розмов. З одного абзацу наприкінці не видно, що студент доручав ШІ, що перевіряв і як виправляв помилки. Тоді за критеріями декомпозиції, контексту, перевірки й виправлення помилок не буде за чим оцінювати.",
+            "offer": "Вивантаження лишаються в репозиторії, але вам їх читати не треба. Щотижня їх читає Хірон і надсилає вам короткий підсумок за рубрикою, а ви переглядаєте лише ті сесії, які він позначить. Ваш абзац про те, як студенти користувалися ШІ, додамо до фінальної рефлексії.",
+            "options": [],
+            "share": true,
+            "brief": {
+              "asks": "Не вимагати від викладача читати щотижневі вивантаження і додати фінальний абзац про використання ШІ.",
+              "change": "Читачем вивантажень зробити Хірона, який щотижня дає викладачу підсумок за рубрикою; викладач лише вибірково переглядає позначені сесії. У фінальну рефлексію додати абзац про використання ШІ.",
+              "conditions": [
+                "Викладач не читатиме вивантаження щотижня."
+              ],
+              "keep": [
+                "Сирі вивантаження кожної сесії у репозиторії",
+                "Щотижнева половина сторінки нотатки",
+                "Рубрика оцінювання за логом",
+                "Шкала Full / half / none"
+              ],
+              "sections": [
+                "Weekly log.",
+                "The hand-in.",
+                "The check."
+              ],
+              "insert_en": "Read by: Chiron, which reads every export and sends the instructor a weekly summary against the rubric; the instructor spot-checks the sessions Chiron flags.\n\nReflection: A weekly half-page individual note written without AI, and a final one-page individual reflection: what went wrong, how the approach changed, why the final forecaster is better than the first, ending with one paragraph on how you used AI."
+            }
+          }
+        ]
+      },
+      {
+        "stance": "none",
+        "stance_quote": "",
+        "items": [
+          {
+            "quote": "Щоб команди не застрягали на підготовці даних, дозвольте їм завантажувати файл опитування прямо в Gemini, нехай сам рахує зважені середні.",
+            "task_quote": "Respondent-level rows never enter the repository or the chat",
+            "covered": "none",
+            "effect": "removes",
+            "action": "refuse",
+            "say": "Завдання прямо забороняє передавати в чат рядки з відповідями респондентів, і анонімність цієї заборони не скасовує. До того ж середні, які Gemini порахує в розмові, неможливо отримати знову з чистого клону. Тоді перевірка повторним запуском і захист втратять сенс, а зважування більше не буде кодом самої команди.",
+            "offer": "Щоб команди не застрягали, дозволимо давати Gemini документацію змінних, абзац з інструкції ESS про ваги, назви стовпців і кілька вигаданих рядків з такою самою структурою. Gemini пише й налагоджує R-код, що рахує зважені середні, а запускається цей код на комп'ютері студента. Звірка в Jamovi і повторний запуск з чистого клону лишаються без змін.",
+            "options": [],
+            "share": true,
+            "brief": {
+              "asks": "Полегшити командам підготовку даних, щоб ШІ допомагав рахувати зважені середні.",
+              "change": "Додати в AI may дозвіл давати ШІ документацію, правило зважування, назви стовпців і вигадані рядки, щоб він писав R-код для зважування; сам код запускається локально.",
+              "conditions": [
+                "Рядки респондентів не потрапляють ні в чат, ні в репозиторій."
+              ],
+              "keep": [
+                "Заборона передавати рядки респондентів у чат і репозиторій",
+                "Звірка зваженого середнього в Jamovi",
+                "Повторний запуск з чистого клону до двох знаків",
+                "Series builder як R-код команди"
+              ],
+              "sections": [
+                "The rails."
+              ],
+              "insert_en": "To get past data preparation, you may give the AI the ESS variable documentation, the weighting guide paragraph, the column names of your downloaded file and a few made-up rows with the same columns (illustrative only, never real respondents); the AI writes and debugs the R code that computes the weighted means, and that code runs on your own machine."
+            }
+          },
+          {
+            "quote": "І щотижневі вивантаження розмов приберіть, я їх однаково не читатиму, вистачить одного абзацу наприкінці про те, як користувалися ШІ.",
+            "task_quote": "Raw AI session exports (a Gemini share link copied into a text file, or the full conversation copied verbatim), one file per session per student as it happens, plus a half-page individual note: what I did, what broke, what I checked and against what.",
+            "covered": "none",
+            "effect": "removes",
+            "action": "refuse",
+            "say": "Рубрику виставляють саме за сирими вивантаженнями розмов. З одного абзацу наприкінці не видно, що студент доручав ШІ, що перевіряв і як виправляв помилки. Тоді за критеріями декомпозиції, контексту, перевірки й виправлення помилок не буде за чим оцінювати.",
+            "offer": "Вивантаження лишаються в репозиторії, але вам їх читати не треба. Щотижня їх читає Хірон і надсилає вам короткий підсумок за рубрикою, а ви переглядаєте лише ті сесії, які він позначить. Ваш абзац про те, як студенти користувалися ШІ, додамо до фінальної рефлексії.",
+            "options": [],
+            "share": true,
+            "brief": {
+              "asks": "Не вимагати від викладача читати щотижневі вивантаження і додати фінальний абзац про використання ШІ.",
+              "change": "Читачем вивантажень зробити Хірона, який щотижня дає викладачу підсумок за рубрикою; викладач лише вибірково переглядає позначені сесії. У фінальну рефлексію додати абзац про використання ШІ.",
+              "conditions": [
+                "Викладач не читатиме вивантаження щотижня."
+              ],
+              "keep": [
+                "Сирі вивантаження кожної сесії у репозиторії",
+                "Щотижнева половина сторінки нотатки",
+                "Рубрика оцінювання за логом",
+                "Шкала оцінок «повністю / наполовину / нічого» для логу"
+              ],
+              "sections": [
+                "Weekly log.",
+                "The hand-in.",
+                "The check."
+              ],
+              "insert_en": "Read by: Chiron, which reads every export and sends the instructor a weekly summary against the rubric; the instructor spot-checks the sessions Chiron flags.\n\nReflection: A weekly half-page individual note written without AI, and a final one-page individual reflection: what went wrong, how the approach changed, why the final forecaster is better than the first, ending with one paragraph on how you used AI."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 2,
+    "seconds": 58.9,
+    "cost_usd": 0.241,
+    "tokens": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 14114,
+      "cache_read_input_tokens": 9868,
+      "output_tokens": 6303
+    }
+  }
+}
