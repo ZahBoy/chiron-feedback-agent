@@ -1,0 +1,69 @@
+{
+  "id": "ChironTest5-A03",
+  "decision": "closed_declined",
+  "headline": "Відхилено",
+  "check_me": [],
+  "chiron_comment": "",
+  "teacher_letter": "Добре, це завдання не беремо. Взяли до відома: «не збігається з тим, що я хотіла перевіряти в цій темі»; «Потрібно ще обговорити на кафедрі».",
+  "disputed": "",
+  "reply": "Добре, це завдання не беремо. Взяли до відома: «не збігається з тим, що я хотіла перевіряти в цій темі»; «Потрібно ще обговорити на кафедрі».",
+  "warnings": [],
+  "answer": {
+    "stance": "declined",
+    "stance_quote": "рішення: повернути",
+    "items": [
+      {
+        "quote": "не збігається з тим, що я хотіла перевіряти в цій темі",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Потрібно ще обговорити на кафедрі.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 8.2,
+    "cost_usd": 0.0637,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 6275,
+      "cache_read_input_tokens": 4023,
+      "output_tokens": 633
+    }
+  }
+}

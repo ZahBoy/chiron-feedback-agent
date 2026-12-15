@@ -1,0 +1,130 @@
+{
+  "id": "ChironTest4-A02",
+  "decision": "revise",
+  "headline": "Доопрацювати · 2 правки Хірону, 1 відповідь вам",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest4-A02. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Дати студентам приклад кожного з двох результатів: «недостатня документація» і «числа не збігаються».\n\nЩо змінити: Ввести три вердикти на статтю (REPRODUCED, DISCREPANCY, INSUFFICIENT DOCUMENTATION) і додати по одному умовному прикладу на розбіжність і на нестачу документації. Для контрольної статті з нестачею документації, яку підтвердив викладач: перевірка 1 зараховується за правильний вердикт, перевірка 2 вимагає, щоб чистий клон дав той самий звіт про прогалину, перевірка 3 не застосовується.\n\nДе: The outcome and its test; The system; The eval set; The held-out check\n\nВставка англійською:\n\n> Each paper ends in one of three verdicts: REPRODUCED, DISCREPANCY, or INSUFFICIENT DOCUMENTATION. Illustrative examples (fictional, not drawn from any held-out paper): (a) DISCREPANCY: the paper reports d = 0.41, t(118) = 2.25. Applying the method section's exclusions to the posted CSV, the engine gets d = 0.29, t(118) = 1.59. The gap is larger than the 0.02 tolerance. When the teacher re-runs the same test on the same file and also gets 0.29, the discrepancy is confirmed, and that counts as a correct result. (b) INSUFFICIENT DOCUMENTATION: the CSV has a column 'resp_cat' coded 1-5, but the codebook says the categories are defined in a supplement that cannot be downloaded. The engine does not guess the coding. It stops before the headline test and reports the variable concerned, the missing document, and where it looked. This is neither a failed reproduction nor a discrepancy. It counts as a correct verdict once the teacher confirms that the document is unavailable.\n\n**Правка 2.** Викладач просить: Вказати, які докази студент зберігає для кожного результату.\n\nЩо змінити: Додати перелік доказів окремо для розбіжності та для нестачі документації; прив'язати його до вихідної теки системи й до опорного набору.\n\nДе: The system; The eval set; The hand-in\n\nВставка англійською:\n\n> Evidence to save for each verdict (illustrative). DISCREPANCY: the published value copied from the paper with its page or table reference; the reproduced output file; the variable map and exclusion rules used; the seed and commit hash. INSUFFICIENT DOCUMENTATION: the missing item named (which variable, which document); the passage in the paper or codebook that points to it; every location checked (OSF page, journal supplement, author page), each with its URL and date; and the engine's gap report. No guessed or imputed values.\n\n**Умови:**\n\n- Викладач хоче мати змогу ставити повний бал за чесний негативний результат.\n- «Недостатня документація» не є ні провалом відтворення, ні розбіжністю.\n- Вердикт про нестачу документації зараховується, лише якщо викладач підтвердив, що документа справді немає.\n- Не писати в завданні, скільки контрольних папок будуть неповними.\n- Докази мають дати викладачеві змогу підтвердити вердикт без повторного пошуку.\n\n**Зберегти:**\n\n- Допуск 0.02 і повторний розрахунок викладача для розбіжностей\n- Поріг 2 з 3 і три контрольні статті від викладача після дедлайну\n- Заборона вигадувати дані\n- Сирі рядки респондентів не потрапляють у репозиторій\n- Опис перевірок 1–3",
+  "teacher_letter": "You wrote: “If the existing tolerance already deals with a genuine numerical discrepancy, a pointer to that paragraph will do. I do not need a new threshold.”\n\nIt does. Check 1 under 'The outcome and its test' says a gap larger than 0.02 still counts as a pass when your own re-run on the same file gives the team's number. 'The held-out check' says the same. The threshold stays as it is. We are only adding the worked example.\n\nIn the assignment: “Test: (1) Reproduction: the reproduced effect size lies within 0.02 of the published value and the test statistic within rounding, or, where it does not, the teacher's independent re-run of the same test on the same file gives the team's number, confirming a real discrepancy.”",
+  "disputed": "",
+  "reply": "You wrote: “If the existing tolerance already deals with a genuine numerical discrepancy, a pointer to that paragraph will do. I do not need a new threshold.”\n\nIt does. Check 1 under 'The outcome and its test' says a gap larger than 0.02 still counts as a pass when your own re-run on the same file gives the team's number. 'The held-out check' says the same. The threshold stays as it is. We are only adding the worked example.\n\nIn the assignment: “Test: (1) Reproduction: the reproduced effect size lies within 0.02 of the published value and the test statistic within rounding, or, where it does not, the teacher's independent re-run of the same test on the same file gives the team's number, confirming a real discrepancy.”",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "Please give the student an example of each outcome",
+        "task_quote": "No invented data to fill gaps when a variable is missing; the engine reports the gap instead",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Дати студентам приклад кожного з двох результатів: «недостатня документація» і «числа не збігаються».",
+          "change": "Ввести три вердикти на статтю (REPRODUCED, DISCREPANCY, INSUFFICIENT DOCUMENTATION) і додати по одному умовному прикладу на розбіжність і на нестачу документації. Для контрольної статті з нестачею документації, яку підтвердив викладач: перевірка 1 зараховується за правильний вердикт, перевірка 2 вимагає, щоб чистий клон дав той самий звіт про прогалину, перевірка 3 не застосовується.",
+          "conditions": [
+            "Викладач хоче мати змогу ставити повний бал за чесний негативний результат.",
+            "«Недостатня документація» не є ні провалом відтворення, ні розбіжністю.",
+            "Вердикт про нестачу документації зараховується, лише якщо викладач підтвердив, що документа справді немає.",
+            "Не писати в завданні, скільки контрольних папок будуть неповними."
+          ],
+          "keep": [
+            "Допуск 0.02 і повторний розрахунок викладача для розбіжностей",
+            "Поріг 2 з 3 і три контрольні статті від викладача після дедлайну",
+            "Заборона вигадувати дані"
+          ],
+          "sections": [
+            "The outcome and its test",
+            "The system",
+            "The eval set",
+            "The held-out check"
+          ],
+          "insert_en": "Each paper ends in one of three verdicts: REPRODUCED, DISCREPANCY, or INSUFFICIENT DOCUMENTATION. Illustrative examples (fictional, not drawn from any held-out paper): (a) DISCREPANCY: the paper reports d = 0.41, t(118) = 2.25. Applying the method section's exclusions to the posted CSV, the engine gets d = 0.29, t(118) = 1.59. The gap is larger than the 0.02 tolerance. When the teacher re-runs the same test on the same file and also gets 0.29, the discrepancy is confirmed, and that counts as a correct result. (b) INSUFFICIENT DOCUMENTATION: the CSV has a column 'resp_cat' coded 1-5, but the codebook says the categories are defined in a supplement that cannot be downloaded. The engine does not guess the coding. It stops before the headline test and reports the variable concerned, the missing document, and where it looked. This is neither a failed reproduction nor a discrepancy. It counts as a correct verdict once the teacher confirms that the document is unavailable."
+        }
+      },
+      {
+        "quote": "say what evidence should be saved",
+        "task_quote": "A pass on each: the re-run lands within tolerance or the discrepancy is explained with the number, the curve runs with a fixed seed, and the critic has approved every specification.",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Вказати, які докази студент зберігає для кожного результату.",
+          "change": "Додати перелік доказів окремо для розбіжності та для нестачі документації; прив'язати його до вихідної теки системи й до опорного набору.",
+          "conditions": [
+            "Докази мають дати викладачеві змогу підтвердити вердикт без повторного пошуку."
+          ],
+          "keep": [
+            "Сирі рядки респондентів не потрапляють у репозиторій",
+            "Опис перевірок 1–3"
+          ],
+          "sections": [
+            "The system",
+            "The eval set",
+            "The hand-in"
+          ],
+          "insert_en": "Evidence to save for each verdict (illustrative). DISCREPANCY: the published value copied from the paper with its page or table reference; the reproduced output file; the variable map and exclusion rules used; the seed and commit hash. INSUFFICIENT DOCUMENTATION: the missing item named (which variable, which document); the passage in the paper or codebook that points to it; every location checked (OSF page, journal supplement, author page), each with its URL and date; and the engine's gap report. No guessed or imputed values."
+        }
+      },
+      {
+        "quote": "If the existing tolerance already deals with a genuine numerical discrepancy, a pointer to that paragraph will do. I do not need a new threshold.",
+        "task_quote": "Test: (1) Reproduction: the reproduced effect size lies within 0.02 of the published value and the test statistic within rounding, or, where it does not, the teacher's independent re-run of the same test on the same file gives the team's number, confirming a real discrepancy.",
+        "covered": "full",
+        "effect": "none",
+        "action": "answer",
+        "say": "It does. Check 1 under 'The outcome and its test' says a gap larger than 0.02 still counts as a pass when your own re-run on the same file gives the team's number. 'The held-out check' says the same. The threshold stays as it is. We are only adding the worked example.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "I can prepare two complete input folders and one deliberately incomplete one.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": false,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 64.1,
+    "cost_usd": 0.1851,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 7230,
+      "cache_read_input_tokens": 4023,
+      "output_tokens": 6321
+    }
+  }
+}

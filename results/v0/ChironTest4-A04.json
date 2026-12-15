@@ -1,0 +1,105 @@
+{
+  "id": "ChironTest4-A04",
+  "decision": "revise",
+  "headline": "Доопрацювати · 2 правки Хірону",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest4-A04. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Викладач просить покроковий іграшковий приклад: чиї мітки порівнюються в ARI і які саме дві колонки йдуть у розрахунок.\n\nЩо змінити: Пояснити «matches solutions» умовним прикладом: обидві колонки описують тих самих людей із половини B. Перша колонка: власні мітки B, друга: мітки, перенесені з моделі половини A.\n\nДе: The agents and prompts.\n\nВставка англійською:\n\n> Worked toy example (illustrative only; not a held-out case). Ten respondents, R1–R10, are split at random into half A (R1–R5) and half B (R6–R10). Cluster half A with the chosen algorithm at k = 2 and keep the fitted model. Cluster half B on its own at k = 2. Then assign each half-B respondent to a half-A cluster using the half-A model (for k-means, the nearest centroid; for another algorithm, the student states how new cases are assigned). The adjusted Rand index is computed on two columns for the same five people, R6–R10: column 1 = labels from clustering B on its own (1, 1, 2, 2, 2); column 2 = labels transferred from A's model (2, 2, 1, 1, 1). Here ARI = 1.00: the cluster numbers are swapped, but ARI ignores label names, so no relabelling is needed. Respondents from half A never appear in these two columns.\n\n**Правка 2.** Викладач просить: Викладач хоче бачити, що означає для вердикту оцінка трохи нижча за поріг студента.\n\nЩо змінити: Додати умовний приклад межової оцінки: ARI трохи нижче порогу дає вердикт «no stable types» разом з оцінкою. Пояснити, що такий негативний результат повноцінний і може отримати повний бал.\n\nДе: The outcome and its test.\n\nВставка англійською:\n\n> Reading a borderline score (illustrative numbers only; the student's own threshold applies). Suppose the student's stability threshold is 0.60 and the split-half adjusted Rand index at the chosen k is 0.58. The verdict is 'no stable types', reported together with the score, the threshold and the k it was computed at. This is a legitimate negative result: on a real file it earns full credit when the numbers reproduce from a clean clone and the plain-language page states plainly that the data do not support types. At the defence the student explains how close the score was to the threshold and whether a second seed moves it across.\n\n**Умови:**\n\n- Приклад викладача: десять респондентів, дві групи по п'ять\n- Вибір алгоритму лишається за студентом, тому правило перенесення міток не прив'язувати лише до k-means\n- У загальній частині листа викладач просить приклад цілком гідного негативного результату, за який можна дати повний бал, бо студенти вміють робити результат переконливим на вигляд\n\n**Зберегти:**\n\n- Студентські алгоритм, правило зупинки й поріг стабільності\n- Перевірка на відкладених файлах 2026-12-08 і критерій заліку\n- Захист 2026-12-10\n- Поріг стабільності обирає й захищає студент\n- Три перевірки відкладеного набору і критерій заліку\n- Перевірка вердикту на другому seed",
+  "teacher_letter": "",
+  "disputed": "",
+  "reply": "",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "Could you walk me through one toy example, right down to the two columns I would put into the calculation?",
+        "task_quote": "Runs the student's one chosen algorithm over a range of k, applies the stopping rule in the config, splits the data at random, re-clusters each half, matches solutions, computes the adjusted Rand index and applies the student's threshold to return the verdict.",
+        "covered": "none",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Викладач просить покроковий іграшковий приклад: чиї мітки порівнюються в ARI і які саме дві колонки йдуть у розрахунок.",
+          "change": "Пояснити «matches solutions» умовним прикладом: обидві колонки описують тих самих людей із половини B. Перша колонка: власні мітки B, друга: мітки, перенесені з моделі половини A.",
+          "conditions": [
+            "Приклад викладача: десять респондентів, дві групи по п'ять",
+            "Вибір алгоритму лишається за студентом, тому правило перенесення міток не прив'язувати лише до k-means"
+          ],
+          "keep": [
+            "Студентські алгоритм, правило зупинки й поріг стабільності",
+            "Перевірка на відкладених файлах 2026-12-08 і критерій заліку",
+            "Захист 2026-12-10"
+          ],
+          "sections": [
+            "The agents and prompts."
+          ],
+          "insert_en": "Worked toy example (illustrative only; not a held-out case). Ten respondents, R1–R10, are split at random into half A (R1–R5) and half B (R6–R10). Cluster half A with the chosen algorithm at k = 2 and keep the fitted model. Cluster half B on its own at k = 2. Then assign each half-B respondent to a half-A cluster using the half-A model (for k-means, the nearest centroid; for another algorithm, the student states how new cases are assigned). The adjusted Rand index is computed on two columns for the same five people, R6–R10: column 1 = labels from clustering B on its own (1, 1, 2, 2, 2); column 2 = labels transferred from A's model (2, 2, 1, 1, 1). Here ARI = 1.00: the cluster numbers are swapped, but ARI ignores label names, so no relabelling is needed. Respondents from half A never appear in these two columns."
+        }
+      },
+      {
+        "quote": "I’d also like to see what a score just below the student’s chosen threshold would mean for the verdict.",
+        "task_quote": "the split-half adjusted Rand index at that number, and a verdict: k stable types, or no stable types.",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Викладач хоче бачити, що означає для вердикту оцінка трохи нижча за поріг студента.",
+          "change": "Додати умовний приклад межової оцінки: ARI трохи нижче порогу дає вердикт «no stable types» разом з оцінкою. Пояснити, що такий негативний результат повноцінний і може отримати повний бал.",
+          "conditions": [
+            "У загальній частині листа викладач просить приклад цілком гідного негативного результату, за який можна дати повний бал, бо студенти вміють робити результат переконливим на вигляд"
+          ],
+          "keep": [
+            "Поріг стабільності обирає й захищає студент",
+            "Три перевірки відкладеного набору і критерій заліку",
+            "Перевірка вердикту на другому seed"
+          ],
+          "sections": [
+            "The outcome and its test."
+          ],
+          "insert_en": "Reading a borderline score (illustrative numbers only; the student's own threshold applies). Suppose the student's stability threshold is 0.60 and the split-half adjusted Rand index at the chosen k is 0.58. The verdict is 'no stable types', reported together with the score, the threshold and the k it was computed at. This is a legitimate negative result: on a real file it earns full credit when the numbers reproduce from a clean clone and the plain-language page states plainly that the data do not support types. At the defence the student explains how close the score was to the threshold and whether a second seed moves it across."
+        }
+      },
+      {
+        "quote": "I’m happy to leave the choice of algorithm to them.",
+        "task_quote": "",
+        "covered": "full",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 56.0,
+    "cost_usd": 0.1724,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 6973,
+      "cache_read_input_tokens": 4023,
+      "output_tokens": 5788
+    }
+  }
+}

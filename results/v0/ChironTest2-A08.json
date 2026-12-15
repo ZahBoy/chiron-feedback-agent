@@ -1,0 +1,50 @@
+{
+  "id": "ChironTest2-A08",
+  "decision": "closed_declined",
+  "headline": "Відхилено",
+  "check_me": [],
+  "chiron_comment": "",
+  "teacher_letter": "Добре, це завдання не беремо. Взяли до відома: «A08 — decline».",
+  "disputed": "",
+  "reply": "Добре, це завдання не беремо. Взяли до відома: «A08 — decline».",
+  "warnings": [],
+  "answer": {
+    "stance": "declined",
+    "stance_quote": "A08 — decline",
+    "items": [
+      {
+        "quote": "A08 — decline",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 4.9,
+    "cost_usd": 0.0567,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 6173,
+      "cache_read_input_tokens": 4023,
+      "output_tokens": 323
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ChironTest2-A09",
+  "decision": "revise",
+  "headline": "Доопрацювати · 1 правка Хірону, 1 відповідь вам",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest2-A09. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Викладач просить для заняття один приклад: дві таблиці прогнозів на той самий тур, як є і з трохи послабленим активним обмеженням, щоб обговорити зміну шансів у конкретному матчі.\n\nЩо змінити: Додати умовний приклад для заняття: синтетична ліга з позначкою synthetic, один тур, дві таблиці прогнозів (базова модель і модель зі злегка послабленою межею активного обмеження), один виділений матч і питання, чому змінилася ймовірність перемоги, з прив'язкою до знаку й величини множника та до зміни сил команд. Конкретні числа визначає Хірон під час генерації прикладу або викладач.\n\nДе: The check\n\nВставка англійською:\n\n> In-class example (illustrative; a synthetic league labelled as synthetic, not any real or held-out league): the same round is forecast twice. Table A uses the fitted model; Table B uses the same data with the binding constraint's bound loosened slightly. One match is highlighted. The class explains why the win probability for that match moved between the two tables, linking the change to the sign and size of the binding constraint's multiplier and to how the two teams' fitted strengths shifted. Numbers in the example are for discussion only and are not used in grading.\n\n**Умови:**\n\n- Приклад потрібен викладачу для пари, щоб розмова не зупинялася на поясненні множників\n\n**Зберегти:**\n\n- Жива зміна обмеження на захисті й повторний показ сертифіката\n- Три контрольні ліги викладач називає після дедлайну; приклад не повинен збігатися з жодною з них\n- Поріг log-loss, сертифікат KKT і перевірка зі зсунутим результатом",
+  "teacher_letter": "Ви писали: «Лігу для своєї роботи хай вибирають самі, будь ласка.»\n\nЦе вже так: студенти самі обирають дві ліги для свого набору перевірки (The eval set). Три контрольні ліги після дедлайну називаєте ви, і вони мають бути поза набором студента. Так і лишаємо, бо інакше систему не вдасться перевірити на нових даних.\n\nУ завданні: «Five past league-weeks from two leagues, each forecast only from data before that week by a tested filter, built before the first model and run on every version.»",
+  "disputed": "",
+  "reply": "Ви писали: «Лігу для своєї роботи хай вибирають самі, будь ласка.»\n\nЦе вже так: студенти самі обирають дві ліги для свого набору перевірки (The eval set). Три контрольні ліги після дедлайну називаєте ви, і вони мають бути поза набором студента. Так і лишаємо, бо інакше систему не вдасться перевірити на нових даних.\n\nУ завданні: «Five past league-weeks from two leagues, each forecast only from data before that week by a tested filter, built before the first model and run on every version.»",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "А можна мені для пари один приклад з двома табличками прогнозів на той самий тур? Одну як є, другу — якщо трохи послабити активне обмеження. Хочу ткнути в конкретний матч і спитати, чому в них змінилися шанси на перемогу.",
+        "task_quote": "The teacher makes one live change (tightens or loosens the binding constraint's bound, or adds a bound on home advantage); the student predicts the direction of the multiplier and the strengths before running, then runs and shows the certificate again.",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Викладач просить для заняття один приклад: дві таблиці прогнозів на той самий тур, як є і з трохи послабленим активним обмеженням, щоб обговорити зміну шансів у конкретному матчі.",
+          "change": "Додати умовний приклад для заняття: синтетична ліга з позначкою synthetic, один тур, дві таблиці прогнозів (базова модель і модель зі злегка послабленою межею активного обмеження), один виділений матч і питання, чому змінилася ймовірність перемоги, з прив'язкою до знаку й величини множника та до зміни сил команд. Конкретні числа визначає Хірон під час генерації прикладу або викладач.",
+          "conditions": [
+            "Приклад потрібен викладачу для пари, щоб розмова не зупинялася на поясненні множників"
+          ],
+          "keep": [
+            "Жива зміна обмеження на захисті й повторний показ сертифіката",
+            "Три контрольні ліги викладач називає після дедлайну; приклад не повинен збігатися з жодною з них",
+            "Поріг log-loss, сертифікат KKT і перевірка зі зсунутим результатом"
+          ],
+          "sections": [
+            "The check"
+          ],
+          "insert_en": "In-class example (illustrative; a synthetic league labelled as synthetic, not any real or held-out league): the same round is forecast twice. Table A uses the fitted model; Table B uses the same data with the binding constraint's bound loosened slightly. One match is highlighted. The class explains why the win probability for that match moved between the two tables, linking the change to the sign and size of the binding constraint's multiplier and to how the two teams' fitted strengths shifted. Numbers in the example are for discussion only and are not used in grading."
+        }
+      },
+      {
+        "quote": "Лігу для своєї роботи хай вибирають самі, будь ласка.",
+        "task_quote": "Five past league-weeks from two leagues, each forecast only from data before that week by a tested filter, built before the first model and run on every version.",
+        "covered": "full",
+        "effect": "none",
+        "action": "answer",
+        "say": "Це вже так: студенти самі обирають дві ліги для свого набору перевірки (The eval set). Три контрольні ліги після дедлайну називаєте ви, і вони мають бути поза набором студента. Так і лишаємо, бо інакше систему не вдасться перевірити на нових даних.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 26.7,
+    "cost_usd": 0.1067,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 7057,
+      "cache_read_input_tokens": 4023,
+      "output_tokens": 2474
+    }
+  }
+}

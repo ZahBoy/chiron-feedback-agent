@@ -1,0 +1,82 @@
+{
+  "id": "ChironTest2-A01",
+  "decision": "revise",
+  "headline": "Доопрацювати · 1 правка Хірону",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest2-A01. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Показувати до запуску AMPL, яку область Держстату прив'язано до якого вузла і що лишилося без пари.\n\nЩо змінити: Додати до вхідних даних і до table_builder таблицю відповідностей «рядок Держстату → вузол» і список рядків та вузлів без пари з обсягами. Таблиця й список мають бути видні до розв'язання моделі. Додати це у приклад вхідних даних.\n\nДе: The system.; The agents and prompts.; DATA\n\nВставка англійською:\n\n> Region-to-node mapping (illustrative format, not a held-out case). Before the AMPL model is run, table_builder writes mapping.csv with one row per row of the downloaded Derzhstat table: source_row_name (e.g. 'Vinnytska oblast'), node_id (e.g. 'Vinnytsia'), match_method (exact or a stated manual rule), volume_t. Every source row with no node and every node with no source row is listed in unmatched.csv with its volume. Both files are shown in the output before solving, are part of the scenario input, and are reproduced on the clean-clone re-run.\n\n**Умови:**\n\n- Показувати до запуску AMPL\n- Має бути видно, чий урожай не потрапив у модель\n- Розмістити в прикладі вхідних даних\n\n**Зберегти:**\n\n- Незалежна перевірка сертифіката\n- Три приховані сценарії і повторний запуск до шести знаків\n- Записана відповідність митних постів\n- Шість прикладів у наборі для перевірки",
+  "teacher_letter": "",
+  "disputed": "",
+  "reply": "",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "09:10 — на іграшковій мережі все зійшлося.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Хочу перед запуском AMPL бачити, яку область до якого вузла прив’язали і що залишилось без пари. Можна це додати в приклад вхідних даних?",
+        "task_quote": "Find the regional harvest table for the chosen commodity and year, download it, convert it to the supply vector with the source row and date recorded in the file header",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Показувати до запуску AMPL, яку область Держстату прив'язано до якого вузла і що лишилося без пари.",
+          "change": "Додати до вхідних даних і до table_builder таблицю відповідностей «рядок Держстату → вузол» і список рядків та вузлів без пари з обсягами. Таблиця й список мають бути видні до розв'язання моделі. Додати це у приклад вхідних даних.",
+          "conditions": [
+            "Показувати до запуску AMPL",
+            "Має бути видно, чий урожай не потрапив у модель",
+            "Розмістити в прикладі вхідних даних"
+          ],
+          "keep": [
+            "Незалежна перевірка сертифіката",
+            "Три приховані сценарії і повторний запуск до шести знаків",
+            "Записана відповідність митних постів",
+            "Шість прикладів у наборі для перевірки"
+          ],
+          "sections": [
+            "The system.",
+            "The agents and prompts.",
+            "DATA"
+          ],
+          "insert_en": "Region-to-node mapping (illustrative format, not a held-out case). Before the AMPL model is run, table_builder writes mapping.csv with one row per row of the downloaded Derzhstat table: source_row_name (e.g. 'Vinnytska oblast'), node_id (e.g. 'Vinnytsia'), match_method (exact or a stated manual rule), volume_t. Every source row with no node and every node with no source row is listed in unmatched.csv with its volume. Both files are shown in the output before solving, are part of the scenario input, and are reproduced on the clean-clone re-run."
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 33.7,
+    "cost_usd": 0.1185,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 7374,
+      "cache_read_input_tokens": 4023,
+      "output_tokens": 2935
+    }
+  }
+}

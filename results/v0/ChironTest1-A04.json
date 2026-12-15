@@ -1,0 +1,75 @@
+{
+  "id": "ChironTest1-A04",
+  "decision": "decline_change",
+  "headline": "Не змінювати, є спірне · 1 спірне вам",
+  "check_me": [],
+  "chiron_comment": "",
+  "teacher_letter": "Ви писали: «Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.»\n\nЯкщо прибрати власні запуски, студент не будуватиме систему й не вибиратиме сам ознаку та конкурентні пояснення. Тоді ви не зможете перевірити його роботу на новому прикладі. Обговорення статті показує думку студента про чужий аргумент. Чи вміє він сам провести чесний тест, з нього не видно.\n\nУ завданні: «At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.»\n\nМожна так: Залишити одну модель і одну статтю, які оберете ви. Студент може взяти код статті. До нього він додає базову модель (частота, довжина, онсет слова) і контроль із перемішуванням. На захисті ви називаєте одного учасника, якого студент ще не запускав. Студент запускає на ньому систему й пояснює, чи витримує аргумент авторів. Чотири пари за 24 години, власний список моделей і другий набір даних прибираємо.",
+  "disputed": "Ви писали: «Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.»\n\nЯкщо прибрати власні запуски, студент не будуватиме систему й не вибиратиме сам ознаку та конкурентні пояснення. Тоді ви не зможете перевірити його роботу на новому прикладі. Обговорення статті показує думку студента про чужий аргумент. Чи вміє він сам провести чесний тест, з нього не видно.\n\nУ завданні: «At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.»\n\nМожна так: Залишити одну модель і одну статтю, які оберете ви. Студент може взяти код статті. До нього він додає базову модель (частота, довжина, онсет слова) і контроль із перемішуванням. На захисті ви називаєте одного учасника, якого студент ще не запускав. Студент запускає на ньому систему й пояснює, чи витримує аргумент авторів. Чотири пари за 24 години, власний список моделей і другий набір даних прибираємо.",
+  "reply": "",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "Власні запуски я би зняла взагалі, бо на цьому тижні ще інший захист.",
+        "task_quote": "At the deadline the teacher releases four pairs the student never ran, one with a model not on the student's list; the frozen system returns outputs within 24 hours and the teacher re-runs them from a clean Colab.",
+        "covered": "none",
+        "effect": "removes",
+        "action": "refuse",
+        "say": "Якщо прибрати власні запуски, студент не будуватиме систему й не вибиратиме сам ознаку та конкурентні пояснення. Тоді ви не зможете перевірити його роботу на новому прикладі. Обговорення статті показує думку студента про чужий аргумент. Чи вміє він сам провести чесний тест, з нього не видно.",
+        "offer": "Залишити одну модель і одну статтю, які оберете ви. Студент може взяти код статті. До нього він додає базову модель (частота, довжина, онсет слова) і контроль із перемішуванням. На захисті ви називаєте одного учасника, якого студент ще не запускав. Студент запускає на ньому систему й пояснює, чи витримує аргумент авторів. Чотири пари за 24 години, власний список моделей і другий набір даних прибираємо.",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Замінити завдання обговоренням однієї статті з однією моделлю, без власних запусків і здачі коду.",
+          "change": "Звузити до однієї моделі й однієї статті, які обирає викладачка. Студент адаптує код статті, додає базову модель і контроль із перемішуванням. Прибрати чотири відкладені пари, повторний запуск за 24 години, список моделей студента і другий набір даних. Нова перевірка: один учасник, якого називає викладачка на захисті. Аргумент авторів обговорюють на парі.",
+          "conditions": [
+            "Модель і статтю обирає викладачка",
+            "Читати й використовувати код статті дозволено",
+            "Того ж тижня в групи інший захист, тож обсяг роботи має бути мінімальним",
+            "На парі обговорюють, чи переконує аргумент авторів"
+          ],
+          "keep": [
+            "Перевірка, що ознака не бачить майбутніх слів, і п'ять суцільних часових блоків для крос-валідації",
+            "Контроль із перемішуванням: 1,000 перестановок, seed 0",
+            "number_checker для висновків",
+            "Лог роботи з ШІ і рубрика",
+            "EEG не потрапляє в репозиторій",
+            "Захист на Practice 8"
+          ],
+          "sections": [
+            "The question",
+            "The outcome and its test",
+            "DATA",
+            "The system",
+            "The agents and prompts",
+            "The eval set",
+            "The held-out check",
+            "The check",
+            "The hand-in",
+            "Weekly log",
+            "Dates",
+            "The build"
+          ],
+          "insert_en": "Reduced version (illustrative): The teacher names one open-weight causal model and one paper on brain–language model similarity. Students may read and reuse the paper's code. Each student restates the paper's central claim as a pre-registered test in protocol.md, adds a baseline (word frequency, length and onset, plus any rival the student names) and the shuffled-feature permutation control (1,000 shuffles, seed 0), and keeps the causal-context and contiguous-fold assertions. In class the group discusses whether the authors' argument is convincing. At the Practice 8 defence the teacher names one subject the student has not run; the student runs the frozen system on it and argues whether the authors' claim survives."
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 34.5,
+    "cost_usd": 0.1595,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 12370,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 3029
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "ChironTest1-A03",
+  "decision": "revise",
+  "headline": "Доопрацювати · 2 правки Хірону",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest1-A03. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Додати на початку завдання речення, що купувати ЕЕГ-прилад не треба.\n\nЩо змінити: Одразу після питання в розділі The question додати одне речення: жодного приладу не купують і не записують, працюють лише з готовими записами THINGS-EEG2, які завантажують самі.\n\nДе: The question.\n\nВставка англійською:\n\n> You do not need to buy or wear any EEG device: all work uses existing recordings from the open THINGS-EEG2 dataset, which you download yourself.\n\n**Правка 2.** Викладач просить: Пояснити на початку, що саме в готовому записі змінюють для порівняння.\n\nЩо змінити: У тому самому вступному реченні чи наступному пояснити, що умови — це зміни у способі використання готового запису (кількість усереднених спроб, набір електродів, часове вікно, чи бачила система цю людину), а не новий запис.\n\nДе: The question.\n\nВставка англійською:\n\n> To compare conditions you change how the existing recording is used, not what is recorded: for example how many trials are averaged, which electrodes are kept, which time window after the image is used, or whether the person was seen during training. Which of these you vary, and over what values, is your pre-registered choice.\n\n**Умови:**\n\n- Викладачка вже сказала групі, що потрібен дешевий шолом; речення має це однозначно виправити.\n- Решту методики через цей коментар не чіпати.\n- Одне коротке пояснення на початку; решту методики не чіпати.\n\n**Зберегти:**\n\n- Назва завдання\n- Таблиця DATA та вимоги до репозиторію\n- Перевірка на відкладених входах, контролі й захист без змін\n- Сітку умов обирає й попередньо реєструє студент; перелік лише як приклади\n- Перевірка на відкладених входах і крос-суб'єктна умова без змін",
+  "teacher_letter": "",
+  "disputed": "",
+  "reply": "",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "До самої роботи з ЕЕГ дісталися хвилин через сорок: з’ясовували, що качати, що вже є у пакеті і що означає «нова людина».",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Тут я сама неправильно прочитала назву й уже встигла сказати групі, що потрібен дешевий шолом :)",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Можна додати на початку одне речення, що купувати прилад не треба",
+        "task_quote": "What could a machine infer about a person from a cheap EEG cap, and under what conditions does that inference stop working?",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Додати на початку завдання речення, що купувати ЕЕГ-прилад не треба.",
+          "change": "Одразу після питання в розділі The question додати одне речення: жодного приладу не купують і не записують, працюють лише з готовими записами THINGS-EEG2, які завантажують самі.",
+          "conditions": [
+            "Викладачка вже сказала групі, що потрібен дешевий шолом; речення має це однозначно виправити.",
+            "Решту методики через цей коментар не чіпати."
+          ],
+          "keep": [
+            "Назва завдання",
+            "Таблиця DATA та вимоги до репозиторію",
+            "Перевірка на відкладених входах, контролі й захист без змін"
+          ],
+          "sections": [
+            "The question."
+          ],
+          "insert_en": "You do not need to buy or wear any EEG device: all work uses existing recordings from the open THINGS-EEG2 dataset, which you download yourself."
+        }
+      },
+      {
+        "quote": "і що саме в готовому записі ми змінюємо для порівняння?",
+        "task_quote": "under which conditions they hold or fail (fewer trials, fewer electrodes, a shorter time window, a brain the system never saw)",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Пояснити на початку, що саме в готовому записі змінюють для порівняння.",
+          "change": "У тому самому вступному реченні чи наступному пояснити, що умови — це зміни у способі використання готового запису (кількість усереднених спроб, набір електродів, часове вікно, чи бачила система цю людину), а не новий запис.",
+          "conditions": [
+            "Одне коротке пояснення на початку; решту методики не чіпати."
+          ],
+          "keep": [
+            "Сітку умов обирає й попередньо реєструє студент; перелік лише як приклади",
+            "Перевірка на відкладених входах і крос-суб'єктна умова без змін"
+          ],
+          "sections": [
+            "The question."
+          ],
+          "insert_en": "To compare conditions you change how the existing recording is used, not what is recorded: for example how many trials are averaged, which electrodes are kept, which time window after the image is used, or whether the person was seen during training. Which of these you vary, and over what values, is your pre-registered choice."
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 27.2,
+    "cost_usd": 0.1553,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 12588,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 2729
+    }
+  }
+}

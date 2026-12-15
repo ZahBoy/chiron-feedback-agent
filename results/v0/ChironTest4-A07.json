@@ -1,0 +1,128 @@
+{
+  "id": "ChironTest4-A07",
+  "decision": "revise",
+  "headline": "Доопрацювати · 2 правки Хірону, 1 відповідь вам",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest4-A07. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Додати до записки практику рядок про те, коли порівняння груп надто непевне для висновку.\n\nЩо змінити: У записці практику для кожного порівняння груп указати, чи можна зробити висновок, чи доказів замало. Студент сам формулює й обґрунтовує свій критерій непевності.\n\nДе: The system.; The agents and prompts.; The held-out check.\n\nВставка англійською:\n\n> The practitioner's note includes, for each group comparison, a line saying whether the evidence is strong enough to call or too uncertain to call. The student states and justifies their own uncertainty criterion (illustrative: interval width compared with the observed between-group difference). The 200-respondent minimum is unchanged; the criterion applies to groups above it.\n\n**Правка 2.** Викладач просить: Показувати кількість респондентів валідаційної половини поруч з інтервалами.\n\nЩо змінити: У таблиці втрат за групами для кожної групи вказати кількість респондентів у валідаційній половині поруч з інтервалами.\n\nДе: The outcome and its test.; The system.; The agents and prompts.\n\nВставка англійською:\n\n> Each group row in the group loss table reports the number of validation-half respondents next to its intervals.\n\n**Умови:**\n\n- Поріг у 200 респондентів лишається без змін.\n- Критерій непевності вище цього порогу обирає й обґрунтовує студент.\n\n**Зберегти:**\n\n- Поріг у 200 респондентів у валідаційній половині\n- Інтервали в таблиці втрат за групами\n- Перевірка на відкладених парах і повторний запуск з новим seed\n- Поріг у 200 респондентів\n- Допуски 0.02 і 0.05 під час повторного запуску\n- Відбір лише на навчальній половині",
+  "teacher_letter": "You wrote: “If the data do not support a claim, I want to be able to give full credit for finding that out.”\n\nA07 already gives full credit for a negative result. The pass mark says a launch prediction that failed and is reported as failed passes. Only a prediction rewritten after seeing the data fails. The outputs must also state the result whether or not the prediction held.\n\nIn the assignment: “A prediction that failed and is reported as failed passes; a prediction rewritten after seeing the data fails.”",
+  "disputed": "",
+  "reply": "You wrote: “If the data do not support a claim, I want to be able to give full credit for finding that out.”\n\nA07 already gives full credit for a negative result. The pass mark says a launch prediction that failed and is reported as failed passes. Only a prediction rewritten after seeing the data fails. The outputs must also state the result whether or not the prediction held.\n\nIn the assignment: “A prediction that failed and is reported as failed passes; a prediction rewritten after seeing the data fails.”",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "If the data do not support a claim, I want to be able to give full credit for finding that out.",
+        "task_quote": "A prediction that failed and is reported as failed passes; a prediction rewritten after seeing the data fails.",
+        "covered": "full",
+        "effect": "none",
+        "action": "answer",
+        "say": "A07 already gives full credit for a negative result. The pass mark says a launch prediction that failed and is reported as failed passes. Only a prediction rewritten after seeing the data fails. The outputs must also state the result whether or not the prediction held.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Could we ask for a line in the practitioner’s note saying when the comparison is too uncertain to call?",
+        "task_quote": "and a one-page note for a practitioner who administers questionnaires, saying for whom the short form can and cannot be used.",
+        "covered": "partial",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Додати до записки практику рядок про те, коли порівняння груп надто непевне для висновку.",
+          "change": "У записці практику для кожного порівняння груп указати, чи можна зробити висновок, чи доказів замало. Студент сам формулює й обґрунтовує свій критерій непевності.",
+          "conditions": [
+            "Поріг у 200 респондентів лишається без змін.",
+            "Критерій непевності вище цього порогу обирає й обґрунтовує студент."
+          ],
+          "keep": [
+            "Поріг у 200 респондентів у валідаційній половині",
+            "Інтервали в таблиці втрат за групами",
+            "Перевірка на відкладених парах і повторний запуск з новим seed"
+          ],
+          "sections": [
+            "The system.",
+            "The agents and prompts.",
+            "The held-out check."
+          ],
+          "insert_en": "The practitioner's note includes, for each group comparison, a line saying whether the evidence is strong enough to call or too uncertain to call. The student states and justifies their own uncertainty criterion (illustrative: interval width compared with the observed between-group difference). The 200-respondent minimum is unchanged; the criterion applies to groups above it."
+        }
+      },
+      {
+        "quote": "I’d like the validation counts next to the intervals.",
+        "task_quote": "the group loss table reports every group with at least 200 validation respondents, with an interval",
+        "covered": "none",
+        "effect": "none",
+        "action": "change",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Показувати кількість респондентів валідаційної половини поруч з інтервалами.",
+          "change": "У таблиці втрат за групами для кожної групи вказати кількість респондентів у валідаційній половині поруч з інтервалами.",
+          "conditions": [
+            "Поріг у 200 респондентів лишається без змін."
+          ],
+          "keep": [
+            "Поріг у 200 респондентів",
+            "Допуски 0.02 і 0.05 під час повторного запуску",
+            "Відбір лише на навчальній половині"
+          ],
+          "sections": [
+            "The outcome and its test.",
+            "The system.",
+            "The agents and prompts."
+          ],
+          "insert_en": "Each group row in the group loss table reports the number of validation-half respondents next to its intervals."
+        }
+      },
+      {
+        "quote": "The others above are questions or edits, not permission to distribute the current briefs.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "0b78fa6bf60b",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 27.8,
+    "cost_usd": 0.1237,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 8149,
+      "cache_read_input_tokens": 4023,
+      "output_tokens": 2884
+    }
+  }
+}
