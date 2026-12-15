@@ -12,10 +12,10 @@ LABELS = {"revise": "Доопрацювати", "decline_change": "Не змін
           "closed_approved": "Погоджено", "closed_declined": "Відхилено", "answer_only": "Відповісти"}
 EFFECTS = {"none": "без змін", "weakens": "слабша", "removes": "зникає"}
 PHRASES = {
-    "uk": {"about": "Ви писали: «{}»", "offer": "Можна так: {}", "where": "У завданні: «{}»", "option": "- Якщо «{}»: {}",
+    "uk": {"about": "У вашому листі: «{}»", "doing": "Просимо Хірона змінити:", "offer": "Можна так: {}", "where": "У завданні: «{}»", "option": "- Якщо «{}»: {}",
            "closed_approved": "Беремо завдання як є.", "closed_declined": "Добре, це завдання не беремо.",
            "noted": " Взяли до відома: {}.", "empty": "Чи берете завдання як є, чи щось змінити?"},
-    "en": {"about": "You wrote: “{}”", "offer": "This would work: {}", "where": "In the assignment: “{}”", "option": "- If “{}”: {}",
+    "en": {"about": "In your message: “{}”", "doing": "We are asking Chiron to change:", "offer": "This would work: {}", "where": "In the assignment: “{}”", "option": "- If “{}”: {}",
            "closed_approved": "We take the assignment as it is.", "closed_declined": "Understood, we drop this assignment.",
            "noted": " Noted: {}.", "empty": "Do you take the assignment as it is, or should something change?"}}
 
@@ -126,7 +126,7 @@ def formal_errors(answer, assignment, feedback):
             bad.append(f"task_quote не дослівна: «{it['task_quote']}»")
         if not it["task_quote"].strip() and (action in ("change", "refuse") or action == "answer" and it["covered"] == "full"):
             bad.append("немає task_quote")
-        if action in ("refuse", "ask", "answer") and not it["say"].strip():
+        if action != "note" and not it["say"].strip():
             bad.append("немає say")
         if action == "change" or action == "refuse" and it["offer"].strip():
             if not brief["change"].strip() or not any(k.strip() for k in brief["keep"]):
@@ -166,8 +166,8 @@ def numbers(text):
 
 def soft_warnings(answer, sources, feedback, case_id, letter_words, comment_words):
     out, foreign = [], foreign_part(feedback, case_id)
-    if letter_words > 180:
-        out.append(f"лист викладачу: {letter_words} слів, межа 180")
+    if letter_words > 250:
+        out.append(f"лист викладачу: {letter_words} слів, межа 250")
     if comment_words > 300:
         out.append(f"коментар Хірону: {comment_words} слів, межа 300")
     for i, it in enumerate(answer["items"], 1):
@@ -227,11 +227,12 @@ def chiron_comment(case_id, items, with_insert=True):
     return "\n\n".join(out)
 
 
-def teacher_parts(decision, items, lang):
+def teacher_parts(decision, items, lang, stance_quote=""):
     """(disputed, reply): what needs the teacher's decision, and answers or the closing line."""
     p, disputed, reply = PHRASES[lang], [], []
     if decision.startswith("closed_"):
-        notes = [f"«{it['quote'].strip(' .')}»" for it in items if it["action"] == "note" and it["share"]]
+        notes = [f"«{it['quote'].strip(' .')}»" for it in items if it["action"] == "note" and it["share"]
+                 and norm(it["quote"]) not in norm(stance_quote)]
         reply.append(p[decision] + (p["noted"].format("; ".join(notes)) if notes else ""))
     if decision == "closed_declined":
         return "", reply[0]
@@ -247,6 +248,9 @@ def teacher_parts(decision, items, lang):
             disputed.append("\n\n".join(block))
         if it["action"] == "answer":
             reply.append("\n\n".join(block))
+    doing = ["- " + it["say"] for it in items if it["action"] == "change" and it["share"]]
+    if doing:
+        reply.append(p["doing"] + "\n\n" + "\n".join(doing))
     if decision == "clarify" and not disputed:
         disputed.append(p["empty"])
     return "\n\n".join(disputed), "\n\n".join(reply)
@@ -349,7 +353,7 @@ def solve(assignment, feedback, case_id, principles, ask):
         check_me.append("вирізано пошту, якої немає у вхідних файлах")
     declined = decision == "closed_declined"
     comment = "" if declined else chiron_comment(case_id, items)
-    disputed, reply = teacher_parts(decision, items, lang)
+    disputed, reply = teacher_parts(decision, items, lang, answer["stance_quote"])
     letter = "\n\n".join(filter(None, (disputed, reply)))
     comment_words = 0 if declined else words(chiron_comment(case_id, items, with_insert=False))
     warnings = dropped + soft_warnings(answer, assignment + feedback + principles, feedback, case_id, words(letter), comment_words)

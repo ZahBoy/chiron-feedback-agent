@@ -19,7 +19,7 @@ def item(action, **fields):
     base = {"quote": "Додайте, будь ласка, приклад рядка таблиці", "task_quote": "", "covered": "none", "effect": "none",
             "action": action, "say": "", "offer": "", "options": [], "share": True, "brief": copy.deepcopy(logic.EMPTY_BRIEF)}
     extra = {
-        "change": {"task_quote": "add a row to the shared table", "brief": copy.deepcopy(BRIEF)},
+        "change": {"task_quote": "add a row to the shared table", "say": "Додамо один умовний рядок.", "brief": copy.deepcopy(BRIEF)},
         "refuse": {"quote": "нехай студенти самі оберуть два дні", "task_quote": HELD_OUT, "effect": "removes",
                    "say": "Ви не побачите роботу на новому.", "offer": "Студент обирає дні для тренування.", "brief": copy.deepcopy(BRIEF)},
         "ask": {"say": "Що саме зменшити?", "options": [{"answer": "Дані", "then": "Скоротимо таблицю"}, {"answer": "Час", "then": "Посунемо строк"}]},
@@ -79,6 +79,11 @@ class Decision(unittest.TestCase):
     def test_answer_only(self):
         self.assertEqual(solve(answer(item("answer")))["decision"], "answer_only")
 
+    def test_teacher_learns_about_every_change(self):
+        r = solve(answer(item("change")))
+        self.assertIn("Просимо Хірона змінити:\n\n- Додамо один умовний рядок.", r["teacher_letter"])
+        self.assertNotIn("Додамо", solve(answer(item("change", share=False), item("refuse")))["teacher_letter"])
+
     def test_nothing_found(self):
         for a in (answer(), answer(item("note"))):
             r = solve(a)
@@ -96,7 +101,7 @@ class Decision(unittest.TestCase):
         english = "Please add an example row to the table, otherwise everyone will write differently."
         r = solve(answer(item("ask", quote="add an example row", say="Which one?", options=[
             {"answer": "Data", "then": "Cut the table"}, {"answer": "Time", "then": "Move the date"}])), feedback=english)
-        self.assertIn("You wrote", r["teacher_letter"])
+        self.assertIn("In your message", r["teacher_letter"])
         self.assertEqual(len(r["calls"]), 1)
 
     def test_markdown_sections(self):
