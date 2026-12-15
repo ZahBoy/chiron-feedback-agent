@@ -30,6 +30,8 @@ def dialogue(path):
             who = "Захарій" if row["type"] == "user" else "Claude"
             if part["type"] == "text":
                 text = clean(part["text"])
+                if re.search(r"\[\d\d:\d\d", text):
+                    text = "[підсумок закритої зустрічі, не публікуємо]"
                 if text and not (who == "Захарій" and NOT_PERSON.match(text)):
                     out.append((who, text))
             elif part["type"] == "tool_use":

@@ -1,0 +1,88 @@
+{
+  "id": "ChironTest3-A23",
+  "decision": "answer_only",
+  "headline": "Відповісти · 2 відповіді вам",
+  "check_me": [],
+  "chiron_comment": "",
+  "teacher_letter": "У вашому листі: «де в умові про мобільність сказано, що ще до перших результатів треба закомітити гіпотезу й правило, за яким визначаємо, чи дані її підтверджують?»\n\nЦе є в розділі «The rails», у списку «The student verifies». Розділ «The build» додає, що memo з гіпотезою та правилом рішення пишуть ще до побудови системи. У «Weekly log» строк для memo: 2026-11-08. На цю саму вимогу спирається пункт (2) перевірки в «The outcome and its test».\n\nУ завданні: «The week-one hypothesis and decision rule are committed before any result is seen»\n\nУ вашому листі: «де ми просимо студентів взяти дані ESS для країни, яку вони самі обрали першого тижня, і вручну перерахувати три клітинки таблиці?»\n\nЦе є в розділі «The rails», у списку «The student verifies». Що eval-країну студент обирає сам і називає в memo першого тижня, сказано в «The eval set». Розділ «The build» вимагає завантажити раунди ESS для цієї країни на практикумі 2–3.11. У «Weekly log» до 2026-11-08 стоїть «three cells checked by hand».\n\nУ завданні: «Three cohort cells for the eval country recomputed by hand in a spreadsheet from the downloaded file»",
+  "disputed": "",
+  "reply": "У вашому листі: «де в умові про мобільність сказано, що ще до перших результатів треба закомітити гіпотезу й правило, за яким визначаємо, чи дані її підтверджують?»\n\nЦе є в розділі «The rails», у списку «The student verifies». Розділ «The build» додає, що memo з гіпотезою та правилом рішення пишуть ще до побудови системи. У «Weekly log» строк для memo: 2026-11-08. На цю саму вимогу спирається пункт (2) перевірки в «The outcome and its test».\n\nУ завданні: «The week-one hypothesis and decision rule are committed before any result is seen»\n\nУ вашому листі: «де ми просимо студентів взяти дані ESS для країни, яку вони самі обрали першого тижня, і вручну перерахувати три клітинки таблиці?»\n\nЦе є в розділі «The rails», у списку «The student verifies». Що eval-країну студент обирає сам і називає в memo першого тижня, сказано в «The eval set». Розділ «The build» вимагає завантажити раунди ESS для цієї країни на практикумі 2–3.11. У «Weekly log» до 2026-11-08 стоїть «three cells checked by hand».\n\nУ завданні: «Three cohort cells for the eval country recomputed by hand in a spreadsheet from the downloaded file»",
+  "warnings": [],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "де в умові про мобільність сказано, що ще до перших результатів треба закомітити гіпотезу й правило, за яким визначаємо, чи дані її підтверджують?",
+        "task_quote": "The week-one hypothesis and decision rule are committed before any result is seen",
+        "covered": "full",
+        "effect": "none",
+        "action": "answer",
+        "say": "Це є в розділі «The rails», у списку «The student verifies». Розділ «The build» додає, що memo з гіпотезою та правилом рішення пишуть ще до побудови системи. У «Weekly log» строк для memo: 2026-11-08. На цю саму вимогу спирається пункт (2) перевірки в «The outcome and its test».",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "де ми просимо студентів взяти дані ESS для країни, яку вони самі обрали першого тижня, і вручну перерахувати три клітинки таблиці?",
+        "task_quote": "Three cohort cells for the eval country recomputed by hand in a spreadsheet from the downloaded file",
+        "covered": "full",
+        "effect": "none",
+        "action": "answer",
+        "say": "Це є в розділі «The rails», у списку «The student verifies». Що eval-країну студент обирає сам і називає в memo першого тижня, сказано в «The eval set». Розділ «The build» вимагає завантажити раунди ESS для цієї країни на практикумі 2–3.11. У «Weekly log» до 2026-11-08 стоїть «three cells checked by hand».",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      },
+      {
+        "quote": "Хочу показати це групі на практикумі.",
+        "task_quote": "",
+        "covered": "none",
+        "effect": "none",
+        "action": "note",
+        "say": "",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "",
+          "change": "",
+          "conditions": [],
+          "keep": [],
+          "sections": [],
+          "insert_en": ""
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 15.5,
+    "cost_usd": 0.0862,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 6654,
+      "cache_read_input_tokens": 4934,
+      "output_tokens": 1597
+    }
+  }
+}

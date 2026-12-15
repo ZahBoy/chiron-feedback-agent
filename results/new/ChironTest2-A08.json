@@ -1,0 +1,93 @@
+{
+  "id": "ChironTest2-A08",
+  "decision": "revise",
+  "headline": "Доопрацювати · 1 правка Хірону, 1 спірне вам",
+  "check_me": [],
+  "chiron_comment": "Завдання ChironTest2-A08. Внесіть лише ці правки, решту не змінюйте.\n\n**Правка 1.** Викладач просить: Додати до таблиці прогнозу колонку зі зміною площі кожної культури проти минулого року в гектарах.\n\nЩо змінити: У вихідній таблиці системи додати колонку «Change vs last year, ha» = прогнозована площа мінус фактична площа тієї ж культури в тому ж регіоні за попередній рік.\n\nДе: The system.\n\nВставка англійською:\n\n> Outputs: For a farmer or a ministry analyst: a one-page table of predicted areas for the main crops with the actual areas when available and a column \"Change vs last year, ha\" (for each crop, the predicted area minus the actual area of the same crop in the same region in the previous year), the land multiplier in hryvnia or dollars per hectare, the binding caps with their multipliers, the KKT certificate, and one paragraph in plain language.\n\n**Умови:**\n\n- Колонка для фермера: видно, на скільки гектарів більше чи менше очікуємо.\n- Рахується для кожної культури в таблиці.\n\n**Зберегти:**\n\n- Критерій заліку, KKT-сертифікат, порівняння з прогнозом «без змін».\n- Решта колонок таблиці.\n\n**Ще не вирішено, не змінювати:**\n\n- «Можна обійтися без чотирьох нових контрольних прикладів після дедлайну й оцінити точність на тих чотирьох, які студент обрав першого тижня? На захисті візьму один із них і попрошу змінити, скажімо, ціну на соняшник.»",
+  "teacher_letter": "У вашому листі: «Можна обійтися без чотирьох нових контрольних прикладів після дедлайну й оцінити точність на тих чотирьох, які студент обрав першого тижня? На захисті візьму один із них і попрошу змінити, скажімо, ціну на соняшник.»\n\nТоді зникне перевірка на нових прикладах: чотири регіон-роки студент обирає сам і два тижні налаштовує модель саме під них, тож точність на них не показує, чи система працює на незнайомих даних. Зміну ціни (зокрема на соняшник) на захисті завдання вже передбачає.\n\nУ завданні: «Four region-years inside the scope, at least one region and one year not in the student's eval set.»\n\nМожна так: Окремий прогін після дедлайну прибрати, а новий приклад перенести на захист: ви називаєте один регіон-рік, якого немає в наборі студента (фактичні площі завантажуєте заздалегідь), студент запускає систему з чистого клону, перевіряються KKT і відтворюваність, а похибка записується поряд із прогнозом «без змін»; на цьому ж прикладі студент змінює ціну. Поріг точності «2 з 4» рахується на чотирьох прикладах студента. Це слабша перевірка: один новий приклад замість чотирьох.\n\nПросимо Хірона змінити:\n\n- До підсумкової таблиці додамо колонку «Зміна проти минулого року, га»: прогнозована площа культури мінус фактична площа тієї ж культури в тому самому регіоні за попередній рік.",
+  "disputed": "У вашому листі: «Можна обійтися без чотирьох нових контрольних прикладів після дедлайну й оцінити точність на тих чотирьох, які студент обрав першого тижня? На захисті візьму один із них і попрошу змінити, скажімо, ціну на соняшник.»\n\nТоді зникне перевірка на нових прикладах: чотири регіон-роки студент обирає сам і два тижні налаштовує модель саме під них, тож точність на них не показує, чи система працює на незнайомих даних. Зміну ціни (зокрема на соняшник) на захисті завдання вже передбачає.\n\nУ завданні: «Four region-years inside the scope, at least one region and one year not in the student's eval set.»\n\nМожна так: Окремий прогін після дедлайну прибрати, а новий приклад перенести на захист: ви називаєте один регіон-рік, якого немає в наборі студента (фактичні площі завантажуєте заздалегідь), студент запускає систему з чистого клону, перевіряються KKT і відтворюваність, а похибка записується поряд із прогнозом «без змін»; на цьому ж прикладі студент змінює ціну. Поріг точності «2 з 4» рахується на чотирьох прикладах студента. Це слабша перевірка: один новий приклад замість чотирьох.",
+  "reply": "Просимо Хірона змінити:\n\n- До підсумкової таблиці додамо колонку «Зміна проти минулого року, га»: прогнозована площа культури мінус фактична площа тієї ж культури в тому самому регіоні за попередній рік.",
+  "warnings": [
+    "пункт 2: числа не з джерел: 4"
+  ],
+  "answer": {
+    "stance": "none",
+    "stance_quote": "",
+    "items": [
+      {
+        "quote": "У таблицю з прогнозом посівів я б додала колонку «Зміна проти минулого року, га». Для кожної культури від прогнозованої площі віднімаємо фактичну за минулий рік у тому ж регіоні.",
+        "task_quote": "Outputs: For a farmer or a ministry analyst: a one-page table of predicted areas for the main crops with the actual areas when available, the land multiplier in hryvnia or dollars per hectare, the binding caps with their multipliers, the KKT certificate, and one paragraph in plain language.",
+        "covered": "none",
+        "effect": "none",
+        "action": "change",
+        "say": "До підсумкової таблиці додамо колонку «Зміна проти минулого року, га»: прогнозована площа культури мінус фактична площа тієї ж культури в тому самому регіоні за попередній рік.",
+        "offer": "",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Додати до таблиці прогнозу колонку зі зміною площі кожної культури проти минулого року в гектарах.",
+          "change": "У вихідній таблиці системи додати колонку «Change vs last year, ha» = прогнозована площа мінус фактична площа тієї ж культури в тому ж регіоні за попередній рік.",
+          "conditions": [
+            "Колонка для фермера: видно, на скільки гектарів більше чи менше очікуємо.",
+            "Рахується для кожної культури в таблиці."
+          ],
+          "keep": [
+            "Критерій заліку, KKT-сертифікат, порівняння з прогнозом «без змін».",
+            "Решта колонок таблиці."
+          ],
+          "sections": [
+            "The system."
+          ],
+          "insert_en": "Outputs: For a farmer or a ministry analyst: a one-page table of predicted areas for the main crops with the actual areas when available and a column \"Change vs last year, ha\" (for each crop, the predicted area minus the actual area of the same crop in the same region in the previous year), the land multiplier in hryvnia or dollars per hectare, the binding caps with their multipliers, the KKT certificate, and one paragraph in plain language."
+        }
+      },
+      {
+        "quote": "Можна обійтися без чотирьох нових контрольних прикладів після дедлайну й оцінити точність на тих чотирьох, які студент обрав першого тижня? На захисті візьму один із них і попрошу змінити, скажімо, ціну на соняшник.",
+        "task_quote": "Four region-years inside the scope, at least one region and one year not in the student's eval set.",
+        "covered": "none",
+        "effect": "removes",
+        "action": "refuse",
+        "say": "Тоді зникне перевірка на нових прикладах: чотири регіон-роки студент обирає сам і два тижні налаштовує модель саме під них, тож точність на них не показує, чи система працює на незнайомих даних. Зміну ціни (зокрема на соняшник) на захисті завдання вже передбачає.",
+        "offer": "Окремий прогін після дедлайну прибрати, а новий приклад перенести на захист: ви називаєте один регіон-рік, якого немає в наборі студента (фактичні площі завантажуєте заздалегідь), студент запускає систему з чистого клону, перевіряються KKT і відтворюваність, а похибка записується поряд із прогнозом «без змін»; на цьому ж прикладі студент змінює ціну. Поріг точності «2 з 4» рахується на чотирьох прикладах студента. Це слабша перевірка: один новий приклад замість чотирьох.",
+        "options": [],
+        "share": true,
+        "brief": {
+          "asks": "Не проводити окремий прогін на чотирьох нових регіон-роках після дедлайну через брак часу перед підсумковим тестом.",
+          "change": "Прибрати окремий прогін після дедлайну; на захисті викладач називає один регіон-рік поза набором студента, студент запускає його з чистого клону і змінює ціну; поріг «2 з 4» рахувати на чотирьох прикладах студента.",
+          "conditions": [
+            "Між дедлайном і підсумковим тестом часу вистачає лише на захисти.",
+            "Решта вимог до захисту без змін.",
+            "Чи має новий приклад випереджати прогноз «без змін», вирішує викладач; перевірка слабшає."
+          ],
+          "keep": [
+            "Пороги KKT 1e-6, невід'ємні множники, відтворюваність 1e-6.",
+            "Ручна перевірка множника землі.",
+            "Дедлайн і тиждень захисту."
+          ],
+          "sections": [
+            "The question.",
+            "The outcome and its test.",
+            "The held-out check.",
+            "The check.",
+            "Dates."
+          ],
+          "insert_en": "**The held-out check.** Chosen by: the instructor (or the teaching assistant on his behalf). How many: One region-year per student inside the scope, with a region and a year not in the student's eval set, named in the defence; the instructor downloads its actual areas from the same source beforehand. When: In the defence, course week 12, from a clean clone. It worked when: The pipeline runs on the named region-year, the KKT certificate passes (stationarity residual below 1e-6, every multiplier nonnegative, every complementary slackness product below 1e-6), the predicted areas reproduce to 1e-6 on a second run, and the error over the five largest crops is recorded next to the no-change forecast. On the same region-year the student changes one thing live (for example a crop price) and shows which multipliers moved."
+        }
+      }
+    ]
+  },
+  "retry": null,
+  "stats": {
+    "version": "183240a456cb",
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "seconds": 39.7,
+    "cost_usd": 0.1343,
+    "tokens": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 6444,
+      "cache_read_input_tokens": 4934,
+      "output_tokens": 4090
+    }
+  }
+}
