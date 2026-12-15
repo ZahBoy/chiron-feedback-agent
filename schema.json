@@ -1,0 +1,49 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stance", "stance_quote", "items"],
+  "properties": {
+    "stance": {"type": "string", "enum": ["approved", "declined", "none"]},
+    "stance_quote": {"type": "string"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["quote", "task_quote", "covered", "effect", "action", "say", "offer", "options", "share", "brief"],
+        "properties": {
+          "quote": {"type": "string"},
+          "task_quote": {"type": "string"},
+          "covered": {"type": "string", "enum": ["full", "partial", "none"]},
+          "effect": {"type": "string", "enum": ["none", "weakens", "removes"]},
+          "action": {"type": "string", "enum": ["change", "refuse", "ask", "answer", "note"]},
+          "say": {"type": "string"},
+          "offer": {"type": "string"},
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["answer", "then"],
+              "properties": {"answer": {"type": "string"}, "then": {"type": "string"}}
+            }
+          },
+          "share": {"type": "boolean"},
+          "brief": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["asks", "change", "conditions", "keep", "sections", "insert_en"],
+            "properties": {
+              "asks": {"type": "string"},
+              "change": {"type": "string"},
+              "conditions": {"type": "array", "items": {"type": "string"}},
+              "keep": {"type": "array", "items": {"type": "string"}},
+              "sections": {"type": "array", "items": {"type": "string"}},
+              "insert_en": {"type": "string"}
+            }
+          }
+        }
+      }
+    }
+  }
+}
